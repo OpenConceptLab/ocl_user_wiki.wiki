@@ -14,3 +14,5 @@
 
 ### Reports
 * [[How To: View, Manage and Download reports]]
+
+Go back to [[Consuming OCL content]] to review or continue the tutorial with [[Managing Data Directories]].
