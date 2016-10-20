@@ -7,4 +7,4 @@ Searching can be done in two ways in OCL. Content can be searched throughout the
 
 
 
-Go back to [[Managing OCL content]] to review or continue the tutorial with [[Repository Search]].
+Go back to [[Consuming OCL content]] to review or continue the tutorial with [[Repository Search]].
