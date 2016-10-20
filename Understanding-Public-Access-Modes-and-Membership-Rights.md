@@ -10,7 +10,12 @@ Note that owners can always edit a source.
 ![Public Access Mode](http://i.imgur.com/vcocT3m.jpg)
 
 
+
+
 ## Membership Rights
 
+In OCL, any member of an organization can edit resources owned by the organization, regardless of who created it. For example, you can create a Source that is owned by an organization you are a member of to allow other members of the organization to edit the source. 
+
+***
 
 Go back to [[User Account Basics]] to review or continue the tutorial with [[Logging In]].
