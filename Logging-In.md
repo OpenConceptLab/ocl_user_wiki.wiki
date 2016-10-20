@@ -5,8 +5,6 @@ _**Before logging in to OCL, make sure that you have your confirmed your email a
 3. Enter your username and password in the respective fields
 
 ![Logging In](http://i.imgur.com/VvwNKIf.png)
-
-
 4. Click the Sign In button to log into your account
 
 
