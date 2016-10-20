@@ -7,22 +7,22 @@ A user is  any one with authorized access to OCL who belongs to the family of st
 
 2. **Organization:**
 An organization is an entity that houses multiple users belong to the same health organization or group and share similar characteristics. Organizations in OCL have their own URL (e.g. [[http://www.openconceptlab.com/orgs/MyOrganization/]]). 
-3. **Repository**
+3. **Repository:**
 A digital directory or storage space which houses related resources and their versions used to accomplish a specific goal.
 
-4. **Concept**
+4. **Concept:**
 A concept represents a unique idea usually represented as individual data elements. Concepts are typically found on data collection tools such as clinical data entry fields. An example would be community health mortality rate.
 
-5. **Source**
+5. **Source:**
 Sources are versioned repositories Sources are created and owned by organization and groups (ICD-10, SNOMED, country-specific health terminology sets). 
 
-6. **Internal and external mapping**
+6. **Internal and external mapping:**
 Relationships between Concepts from different Sources are shown through Mappings. 
 
 * Internal mappings relate one concept (the reference concept) to another concept (the destination concept) from a Source stored in OCL (e.g. to map two Concepts that are both in CIEL)
 * External mappings relate one concept to another concept from a source stored outside OCL (e.g. to map a Concept from CIEL to a Concept in RxNorm)
 
-7. **Collection**
+[7]. **Collection:**
 Collections are groups of mappings stored in OCL
 
-8. Versions
+8. **Versions:**
