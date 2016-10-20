@@ -14,4 +14,4 @@ Logging In
 
 
 
-Go back to [[user Account Basics]] to review or continue the tutorial with [[Resetting Password]].
+Go back to [[User Account Basics]] to review or continue the tutorial with [[Resetting your Password]].
