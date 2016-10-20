@@ -9,4 +9,4 @@ First, let’s set up an account.
 5.	Follow the link in the email to confirm your e-mail address and activate your account
 
 
-Go back to [[user Account Basics]] to review or continue the tutorial with [[Understanding Public Access Modes and Membership Rights]].
+Go back to [[User Account Basics]] to review or continue the tutorial with [[Understanding Public Access Modes and Membership Rights]].
