@@ -7,11 +7,11 @@
 **The Nuts and Bolts**
 
 1. [[Getting Started]]
-2. [[Setting up an Organization]]
-3. [[Adding and Managing Sources]]
-4. [[Creating Concepts]]
-5. [[Mapping Concepts]]
-6. [[Creating and Managing Collections]]
+2. [[Consuming OCL content]]
+3. [[Managing Data Dictionaries]]
+4. [[Managing Collections]]
+5. [[Setting up an Organization]]
+6. [[Advanced Topics]]
 7. [[Repository Versioning]]
 8. [[Exporting Repositories]]
 
