@@ -12,6 +12,9 @@ To conduct a repository search, you should be logged into your account
 ***
                               
 * Enter your search term or phrase directly into the search bar
+* You may want to specify the particular version of the resource by clicking the **Collection Version** drop down box to the left of the search bar                                                          
+![Collection Version Drop Down](http://i.imgur.com/myPyO5d.png)
+
 4. If you want results that match the exact phrase you typed, check off the **Exact match** checkbox
 5. Click the ![Search Icon](http://i.imgur.com/72fBbH8.png) icon to view your results.
 6. Your results should be displayed as shown below:
