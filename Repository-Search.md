@@ -19,8 +19,11 @@ To conduct a repository search, you should be logged into your account
 5. Click the ![Search Icon](http://i.imgur.com/72fBbH8.png) icon to view your results.
 6. Your results should be displayed as shown below:
 
+***
 
 ![Repository Search Results](http://i.imgur.com/JAiDJFZ.png)
+
+***
 
 * You may want to refine your search results by applying a filter. For a list of the available filters, click the **Sort by** button.
 
