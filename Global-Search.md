@@ -21,4 +21,9 @@ To conduct a global search:
 ***
 * Click the resource which has at least 1 search result to view the details.
 
+***
+![Search Results](http://i.imgur.com/Jh9yGhy.png)
+
+***
+
 Go back to [[Consuming OCL content]] to review or continue the tutorial with [[Repository Search]].
