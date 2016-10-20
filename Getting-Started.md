@@ -1,13 +1,12 @@
-##Signing Up
+##Getting Started
 
 _**Ok, I want to learn more: how do I get started?**_
 
-First, let’s set up an account. 
 
-1. Direct your browser to www.openconceptlab.org
-2. In the top right of the page, choose **Sign Up**
-3. Enter your full name, desired username, e-mail address and password
-4. An e-mail will be sent to your email Inbox
-5. Follow the link in the email to confirm your e-mail address and activate your account
 
-Feel free to get to browse through the Open Concept Lab to get to know what is available. When you are ready, move to the next step in the tutorial on [[Setting Up an Organization]].
+1. [[Definition of Terms]] - You may want to review a list of terms and definitions here first
+2. [[Technical Requirements]] - What browsers and devices work with OCL?
+3. [[User Account Creation]] - How can I create and sing into my account?
+
+
+Done? Move to the next step in the tutorial on [[Consuming OCL content]].
