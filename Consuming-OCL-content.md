@@ -13,4 +13,4 @@
 * [[How To: Download and Export Collections]]
 
 ### Reports
-* [[How To: View, manage and download reports]]
+* [[How To: View, Manage and Download reports]]
