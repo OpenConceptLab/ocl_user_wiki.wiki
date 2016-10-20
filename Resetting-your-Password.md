@@ -5,7 +5,7 @@ You may want to reset your password for a variety of reasons. Perhaps you have f
 3. Click the **Forgot Password?** link                                                                             
 ![Reset Password](http://i.imgur.com/Dh3YjSP.png)                                                   
 
-4. Enter the email address you signed up with and click the Reset My Password button. 
+4. Enter the email address you signed up with and click the **Reset My Password** button. 
 5. You should receive an email in your mail account. Follow the instructions to reset your account. 
 
 
