@@ -1,4 +1,4 @@
-**Searching can be done in two ways in OCL. Content can be searched throughout the system (global search) or via a specific resource repository (repository search).**
+**Search can be done in two ways in OCL. Content can be searched throughout the system (global search) or via a specific resource repository (repository search).**
 
 To conduct a global search:
 
