@@ -16,7 +16,7 @@ To conduct a global search:
 5. You should see a blue box in the top left corner displaying the number of results obtained for each resource (concept, source, collection, mapping, organization, and user).
 
 ***
-![Blue Search Box](http://i.imgur.com/KkJB86b.png)
+![Blue Search Box](http://i.imgur.com/r0BrDpH.png)
 
 ***
 * Click the resource which has at least 1 search result to view the details.
