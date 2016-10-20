@@ -13,6 +13,6 @@
 * [[How To: Download and Export Collections]]
 
 ### Reports
-* [[How To: View, Manage and Download reports]]
+* [[How To: View, Manage and Download Reports]]
 
 Go back to [[Home]] to review or continue the tutorial with [[Managing Data Directories]].
