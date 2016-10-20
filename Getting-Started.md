@@ -1,4 +1,4 @@
-![Getting Started](http://www.iconsfind.com/wp-content/uploads/2013/11/Objects-Running-man-icon.png)
+/<image>
 
 _**Ok, I want to learn more: how do I get started?**_
 
