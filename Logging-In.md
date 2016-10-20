@@ -7,7 +7,7 @@ _**Before logging in to OCL, make sure that you have your confirmed your email a
 ![Logging In](http://i.imgur.com/VvwNKIf.png)                                         
 4. Click the **Sign In** button to log into your account
 
-**_Important: For security reasons please follow the following best practices in managing your user account_**            
+**_Important: For security reasons please follow the following best practices_**            
 * Do not use the same username and password
 * Change your password frequently; changing it once every month is a good practice
 
