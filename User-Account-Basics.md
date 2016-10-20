@@ -1,3 +1,5 @@
+## To begin creating and editing content on OCL you need to create an account first.
+
 
 * [[Signing Up]]
 * [[Understanding Public Access Modes and Membership Rights]]
