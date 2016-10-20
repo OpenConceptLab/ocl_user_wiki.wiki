@@ -13,9 +13,12 @@ To conduct a global search:
 * Enter your search term or query into the search bar
 3. If you want results that match the exact phrase you typed, check off the **Exact match** checkbox
 4. Click the ![Search Icon](http://i.imgur.com/72fBbH8.png) icon to view your results
-
+5. You should see a blue box in the top left corner displaying the number of results obtained for each resource (concept, source, collection, mapping, organization, and user).
 
 ***
+![Blue Search Box](http://i.imgur.com/KkJB86b.png)
 
+***
+* Click the resource which has at least 1 search result to view the details.
 
 Go back to [[Consuming OCL content]] to review or continue the tutorial with [[Repository Search]].
