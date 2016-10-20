@@ -7,7 +7,6 @@
 **The Nuts and Bolts**
 
 1. [[Getting Started]]
-1. 1. Definition of Terms
 2. [[Setting up an Organization]]
 3. [[Adding and Managing Sources]]
 4. [[Creating Concepts]]
