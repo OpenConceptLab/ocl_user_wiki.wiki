@@ -1,3 +1,4 @@
+## Public Access Modes
 OCL resources can be accessed and modified by users in the system depending on their Public Access properties. OCL defines 3 Public Access properties for each resource (concept, source, collections) namely:
 
 * View (default) -  Any user may view the resource
@@ -9,7 +10,7 @@ Note that owners can always edit a source.
 ![Public Access Mode](http://i.imgur.com/vcocT3m.jpg)
 
 
-
+## Membership Rights
 
 
 Go back to [[User Account Basics]] to review or continue the tutorial with [[Logging In]].
