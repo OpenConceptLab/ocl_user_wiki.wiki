@@ -7,10 +7,12 @@ OCL resources can be accessed and modified by users in the system depending on t
 
 Note that owners can always edit a source.
 
+***
+
 ![Public Access Mode](http://i.imgur.com/vcocT3m.jpg)
 
 
-
+***
 
 
 ## Membership Rights
