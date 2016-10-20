@@ -1,4 +1,4 @@
-_**Repository search involves searching within a specific resource directory (such as a concept, source, or collection) for a specific instance. An example would be searching for a particular instance of ICD-10 **_
+_**Repository search involves searching within a specific resource directory (such as a concept, source, or collection) for a specific instance. An example would be searching for ... **_
 
 To conduct a repository search, you should be logged into your account
 
