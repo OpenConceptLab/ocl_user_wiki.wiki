@@ -22,7 +22,7 @@ Relationships between Concepts from different Sources are shown through Mappings
 * Internal mappings relate one concept (the reference concept) to another concept (the destination concept) from a Source stored in OCL (e.g. to map two Concepts that are both in CIEL)
 * External mappings relate one concept to another concept from a source stored outside OCL (e.g. to map a Concept from CIEL to a Concept in RxNorm)
 
-[7]. **Collection:**
+7. **Collection:**
 Collections are groups of mappings stored in OCL
 
 8. **Versions:**
