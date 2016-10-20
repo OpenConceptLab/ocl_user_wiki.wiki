@@ -1,8 +1,12 @@
-OCL
+OCL resources can be accessed and modified by users in the system depending on their Public Access properties. OCL defines 3 Public Access properties for each resource (concept, source, collections) namely:
 
+* View (default) -  Any user may view the resource
+* Edit – Any user may edit the resource
+* None – Only owners may view or edit the resource. Note that this requires a premium account to OCL.
 
+Note that owners can always edit a source.
 
-
+![Public Access Mode](http://i.imgur.com/vcocT3m.jpg)
 
 
 
