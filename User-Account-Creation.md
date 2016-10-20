@@ -1,7 +1,8 @@
-First, let’s set up an account.
 
-1.	Direct your browser to www.openconceptlab.org
-2.	In the top right of the page, choose Sign Up
-3.	Enter your full name, desired username, e-mail address and password
-4.	An e-mail will be sent to your email Inbox
-5.	Follow the link in the email to confirm your e-mail address and activate your account
+* [[Signing Up]]
+* [[Understanding Public Access Modes and Membership Rights]]
+* [[Logging In]]
+* [[Resetting your Password]]
+
+
+Done with this section? You can learn more about exports, CSV downloads and searching on the [[Consuming OCL content]] page
