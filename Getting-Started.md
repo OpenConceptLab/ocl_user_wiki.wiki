@@ -1,4 +1,4 @@
-![Getting Started](http://imgur.com/a/QKMM4).
+![Getting Started](http://imgur.com/ZomrQhT).
 
 _**Ok, I want to learn more: how do I get started?**_
 
