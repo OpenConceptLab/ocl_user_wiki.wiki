@@ -2,8 +2,8 @@
 
 To conduct a repository search, you should be logged into your account
 
-* Click on the target resource you want to search within (cold be a source, concept, mapping, or collection)
-2. If the resource is searchable, you should see a page similar to the image below: (Note that in this case, the example resource is a concept)
+* Click on the target resource you want to search within (could be a source, concept, mapping, or collection)
+2. If the resource is searchable, you should see a page similar to the image below: (The resource in the image below is a source)
 
 ***
 
