@@ -21,7 +21,6 @@ To conduct a repository search, you should be logged into your account
 
 * You may want to refine your search results by applying a filter. For a list of the available filters, click the **Sort by** button.
 
-***
  ![Sort By Button](http://i.imgur.com/Q5FPICM.png)
 
 
