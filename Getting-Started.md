@@ -1,4 +1,4 @@
-##Getting Started
+
 
 _**Ok, I want to learn more: how do I get started?**_
 
