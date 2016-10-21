@@ -8,11 +8,16 @@ OCL is an open-source platform that enables organizations to use standardized te
 The easiest way to learn how to use OCL is to follow the work through the documentation in order:
 
 ## Overview
+* About OCL
+* Features
+* Roadmap
+* OCL / Open-source Community
 * What is a Terminology Management Service?
 * Modeling indicators
 * Mapping a data collection instrument
 * Managing a data dictionary
 * Case study: Ethiopia Ministry of Health
+* Partnerships: CIEL, etc.
 
 ## User Documentation
 
@@ -46,3 +51,7 @@ The easiest way to learn how to use OCL is to follow the work through the docume
 * Administrator
 * Curator
 * Consumer
+
+
+## Other Stuff
+* CIEL License
