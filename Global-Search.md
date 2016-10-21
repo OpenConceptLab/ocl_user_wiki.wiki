@@ -26,4 +26,4 @@ To conduct a global search:
 
 ***
 
-Go back to [[Consuming OCL content]] to review or continue the tutorial with [[Repository Search]].
+Go back to [[Searching and Using Dictionaries]] to review or continue the tutorial with [[Repository Search]].
