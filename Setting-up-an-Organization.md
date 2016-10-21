@@ -36,4 +36,4 @@ Then, add the member.
 ![addamember](http://i.imgur.com/HREyXJB.jpg) 
 
 
-This completes the **Organization** tutorial. Go back to [[Settmanaging Content]] to review or continue the tutorial with [[Mapping Concepts]]. Next, read the [[Adding and Managing Sources]] tutorial.
+This completes the **Organization** tutorial.  Next, read the [[Adding and Managing Sources]] tutorial.
