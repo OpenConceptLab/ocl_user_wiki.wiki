@@ -10,4 +10,4 @@
 
 ***
 
-Go back to [[Home]] to review or continue the tutorial with [[Managing Data Dictionaries]].
+Go back to [[Home]] to review or continue the tutorial with [[Managing Content]].
