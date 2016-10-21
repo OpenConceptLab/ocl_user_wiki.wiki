@@ -3,7 +3,7 @@
 * [[Repository Search]]
 
 ### Exporting
-* [[How To: Download and Export Resources]]
+* [[How To: Download or Export Resources]]
 
 ### Reports
 * [[How To: View, Manage and Download Reports]]
