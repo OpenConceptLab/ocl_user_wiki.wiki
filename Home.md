@@ -31,3 +31,8 @@ The easiest way to learn how to use OCL is to follow the work through the docume
     * API Access
     * Subscribing to Sources with OpenMRS
 
+
+User Roles
+* Administrator
+* Curator
+* Consumer
