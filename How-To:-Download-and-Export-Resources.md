@@ -2,7 +2,7 @@
 Downloading resources begins by first searching for the specific resource. Visit the tutorial on [[Repository Search]] to review how to search for resources.
 
 
-### To download all the resources in your result set:
+#### To download all the resources in your result set:
 
 * Conduct your search by specifying your search term or phrase
 * From your result set, click the ![Download CSV](http://i.imgur.com/3y1KGgm.png) icon located next to the search bar and choose **Formatted CSV.** 
