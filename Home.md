@@ -8,7 +8,26 @@ OCL is an open-source platform that enables organizations to use standardized te
 The easiest way to learn how to use OCL is to follow the work through the documentation in order:
 
 1. [[Getting Started]] 
+    * Definition of Terms
+    * Technical Requirements
+    * User Account Basics
 2. [[Managing Content]]
+    * Working with Sources
+    * Working with Concepts
+    * Mapping Concepts
+    * Working with Collections
+    * Working with Versions
 3. [[Searching and Using Dictionaries]]
+    * Searching
+        * Global Search
+        * Repository Search
+    * Exporting
+        * How To: Download or Export Resources
+    * Reports
+        * How To: View, Manage and Download Reports
 5. [[Setting up an Organization]]
+    * Creating Organization Profile
+    * Managing Teams
 6. [[Advanced Topics]]
+    * Subscribing to Sources with OpenMRS
+
