@@ -45,4 +45,4 @@ To _Map_ one _Concept_ (the reference concept) to another _Concept_ (the destina
 
 ***
 
-Go back to [[Managing Content]] to review or continue the tutorial with [[Mapping Collections]]. 
+Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Collections]]. 
