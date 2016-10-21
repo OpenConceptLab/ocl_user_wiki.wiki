@@ -21,7 +21,6 @@ Downloading resources begins by first searching for the specific resource. Visit
 ***
 ![Search Results](http://i.imgur.com/w2iLjiN.png)
 
-* 
 
 ## Exporting Resources
 ***
