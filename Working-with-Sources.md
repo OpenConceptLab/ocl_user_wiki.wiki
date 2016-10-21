@@ -8,9 +8,10 @@ Sources get to the core of what OCL is all about. Sources are packages of clinic
 Again, this gets to the core functionality of OCL.  Users can upload their proprietary sources to OCL, and then map them to internationally recognized standards. Mapping your terminology to standardized terminology increases the interoperability of data. 
 
 #####*How To: Create, Edit, Delete and Retire Sources*
-1. Go to your account profile by clicking your username. 
-2. xxxx need to add more about this once it’s live, including eventual screenshots/training video
+* 
 
 
+***
 
+Go back to [[Managing Content] to review or continue the tutorial with [[Working with Concepts]].
 
