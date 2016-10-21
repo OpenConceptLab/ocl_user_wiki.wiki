@@ -3,3 +3,8 @@ Collections are versioned repositories of references to existing concepts and ma
 
 Note: Sources are used to actually create or edit concepts and mappings. Refer to [[Adding and Managing Sources]] for more information.
 
+## Creating a Collection
+
+
+***
+Go back to [[Managing Content]] to review or continue the tutorial with [[Searching and Using Dictionaries]]. 
