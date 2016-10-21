@@ -1,5 +1,5 @@
 ## Downloading Resources
-Downloading resources begins by first searching for the specific resource. Visit the tutorial on [[Repository Search]] to review how to search for resources.
+Downloading resources begins by first searching for the specific resource. Visit the tutorial on [[Global Search]] and [[Repository Search]] to review how to search for resources.
 
 
 ### To download/export all the resources in your result set:
