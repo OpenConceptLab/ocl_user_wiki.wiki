@@ -7,4 +7,4 @@ Note: Sources are used to actually create or edit concepts and mappings. Refer t
 
 
 ***
-Go back to [[Managing Content]] to review or continue the tutorial with [[Searching and Using Dictionaries]]. 
+Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Versions]]. 
