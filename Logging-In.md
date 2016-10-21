@@ -6,7 +6,7 @@ _**Before logging in to OCL, make sure that you have your confirmed your email a
 
 ***
 
-![Logging In](http://i.imgur.com/VvwNKIf.png)  
+![Logging In](http://i.imgur.com/GscWrem.png)  
 
 ***
                                        
