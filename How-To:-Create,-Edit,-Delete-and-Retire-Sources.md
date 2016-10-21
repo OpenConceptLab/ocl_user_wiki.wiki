@@ -1,6 +1,6 @@
 ## Creating a Source
 
-***
+
 * Log into your OCL account
 * On your home page, click the **New User Source** link as shown below                                  
 
