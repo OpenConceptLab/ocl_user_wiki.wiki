@@ -9,10 +9,10 @@ Downloading resources begins by first searching for the specific resource. Visit
 
 ### To download a specific resource from the result set:
 
-* Click on the ![Instance icon](http://i.imgur.com/iJf3056.png) icon to the right of the resource you want to select. Note that the number of active instances should be displayed next to the icon and should be at least 1
+* Click on the ![Instance icon](http://i.imgur.com/iJf3056.png) icon to the right of the resource you want to select. Note that the number of active instances should be displayed next to the icon and should be at least 1 (as indicated by the red arrow in the image below)
 
 ***
-![Specific Instance of Resource](http://i.imgur.com/Qbwmrj5.png)
+![Specific Instance of Resource](http://i.imgur.com/xSQDArx.png)
 
 ***
 
