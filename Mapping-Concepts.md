@@ -43,3 +43,6 @@ To _Map_ one _Concept_ (the reference concept) to another _Concept_ (the destina
 * Enter the url of the _Concept_ you are mapping to (the destination concept). This is a url from a _Source_ stored outside of OCL. 
 
 
+***
+
+Go back to [[Managing Content]] to review or continue the tutorial with [[Mapping Collections]]. 
