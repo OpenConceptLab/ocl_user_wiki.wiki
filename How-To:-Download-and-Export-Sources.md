@@ -16,7 +16,7 @@ Downloading resources begins by first searching for the specific resource. Visit
 
 ***
 
-* On the specifics resource's detail page, click on the ![CSV icon](http://i.imgur.com/Hr0Vh8f.png) icon next to the search bar to begin the download
+* On the specific resource's detail page, click on the ![CSV icon](http://i.imgur.com/Hr0Vh8f.png) icon next to the search bar to begin the download
 
 ***
 ![Search Results](http://i.imgur.com/w2iLjiN.png)
