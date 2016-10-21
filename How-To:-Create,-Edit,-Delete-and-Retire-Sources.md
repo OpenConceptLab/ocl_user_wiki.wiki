@@ -34,7 +34,7 @@ Now you can view your _source_ on your Organization profile.
 
 ## Managing a Source
 
-**Once you've added your Concept, you can view Concept Details, any Mappings, and the edit History.**
+**Once you've added your Source, you can **View** and **Edit** Source Details, as well as **Delete** and **Retire** them.
 
 * **To Edit** your _Source_:
 
