@@ -13,5 +13,5 @@ Again, this gets to the core functionality of OCL.  Users can upload their propr
 
 ***
 
-Go back to [[Managing Content] to review or continue the tutorial with [[Working with Concepts]].
+Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Concepts]].
 
