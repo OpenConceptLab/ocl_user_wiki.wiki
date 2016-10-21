@@ -7,9 +7,8 @@
 **The Nuts and Bolts**
 
 1. [[Getting Started]]
-2. [[Consuming OCL content]]
-3. [[Managing Content]]
-4. [[Managing Collections]]
+2. [[Managing Content]]
+4. [[Searching and Using Dictionaries]]
 5. [[Setting up an Organization]]
 6. [[Advanced Topics]]
 7. [[Repository Versioning]]
