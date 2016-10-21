@@ -1,4 +1,4 @@
-### Downloading Resources
+## Downloading Resources
 Downloading resources begins by first searching for the specific resource. Visit the tutorial on [[Repository Search]] to review how to search for resources.
 
 
@@ -20,14 +20,14 @@ Downloading resources begins by first searching for the specific resource. Visit
 
 *On the detail page for the source
 
-* Select the resource(s) from the search result set (as shown below) and click the ![Download CSV](http://i.imgur.com/9ksZxR6.png) icon
+* Select the resource(s) from the search result set (as shown below) and click the ![Download CSV](http://i.imgur.com/Hr0Vh8f.png) icon
 
 ***
 ![Search Results](http://i.imgur.com/Qbwmrj5.png)
 
 * 
 
-### Exporting Resources
+## Exporting Resources
 ***
 
 Go back to [[Consuming OCL content]] to review or continue the tutorial with [[How To: Download and Export Concepts]].
