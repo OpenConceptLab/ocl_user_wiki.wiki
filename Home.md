@@ -8,8 +8,7 @@ OCL is an open-source platform that enables organizations to use standardized te
 The easiest way to learn how to use OCL is to follow the work through the documentation in order:
 
 1. [[Getting Started]] 
-2. [[Consuming OCL content]]
-3. [[Managing Content]]
-4. [[Managing Collections]]
+2. [[Managing Content]]
+3. [[Searching and Using Dictionaries]]
 5. [[Setting up an Organization]]
 6. [[Advanced Topics]]
