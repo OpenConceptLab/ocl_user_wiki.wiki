@@ -22,8 +22,6 @@ A subset is a curated *collection* of concepts, pulled from the sources availabl
 
 The resultant subset is called a **collection**. Collections may be domain specific (e.g. oncology), or health system specific (e.g. CHW-provided postpartum care).  
 
-#####Further Reading
-[[Collections]]
+***
 
-**Learn how to** 
-* add to a source [[Adding to Sources]]
+Go back to [[Working with Sources]] to review or continue the tutorial with [[How To: Create, Edit, Delete and Retire Sources]].
