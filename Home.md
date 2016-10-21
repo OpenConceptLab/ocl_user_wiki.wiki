@@ -21,10 +21,10 @@ The easiest way to learn how to use OCL is to follow the work through the docume
     * Searching
         * Global Search
         * Repository Search
-    * Exporting
-        * How To: Download or Export Resources
-    * Reports
-        * How To: View, Manage and Download Reports
+    * Reports and Exporting
+        * How To: Download Search Results as formatted CSV
+        * How To: Download Repository Version as formatted CSV
+        * How To: Export Repository Version as fully-specified JSON
 5. [[Setting up an Organization]]
     * Creating Organization Profile
     * Managing Teams
