@@ -2,7 +2,7 @@
 
 ### [[Working with Concepts]]
 
-### [[Working with Mappings]]
+### [[Mapping Concepts]]
 
 ### [[Working with Versions]]
 
