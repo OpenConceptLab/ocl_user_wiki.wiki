@@ -34,7 +34,20 @@ Now you can view your _source_ on your Organization profile.
 
 ## Managing a Source
 
+**Once you've added your Concept, you can view Concept Details, any Mappings, and the edit History.**
 
+* **To Edit** your _Source_:
+
+* On your home page, click the source you want to edit.
+* Click the **Gears** icon (![Gears Icon](http://i.imgur.com/laHw8W3.png) ) next to Source name to make edits to your source.
+* When done, click the **Update** button at the bottom of the form
+* **To Delete** the source, click the  icon next to the 
 ***
 
+* **To Delete** your _Source_:
+
+* On your home page, click the target source.
+* Click the **Gears** icon (![Gears Icon](http://i.imgur.com/laHw8W3.png) ) next to Source name to make edits to your source.
+* When done, click the **Update** button at the bottom of the form
+***
 This completes the **Sources** tutorial. Head back to [[Working with Sources]] or continue to **[[Working with Concepts]]** tutorial. 
