@@ -39,13 +39,9 @@ Now you can view your _source_ on your Organization profile.
 * **To Edit** your _Source_:
 
 * On your home page, click the source you want to edit.
-* Click the **Gears** icon (![Gears Icon](http://i.imgur.com/laHw8W3.png) ) next to Source name to make edits to your source.
+* Click the **Gears** icon ![Gears Icon](http://i.imgur.com/laHw8W3.png)  next to Source name to make edits to your source.
 * When done, click the **Update** button at the bottom of the form
-* **To Delete** the source, click the (!Trash Icon]() icon next to the **Gears** icon  and confirm your action
-
-***
-
-Click **Delete**  
+* **To Delete** the source, click the ![Trash Icon](http://i.imgur.com/zSd1Eu4.png) icon next to **Edit Source**  and confirm your action
 
 ***
 This completes the **Sources** tutorial. Head back to [[Working with Sources]] or continue to **[[Working with Concepts]]** tutorial. 
