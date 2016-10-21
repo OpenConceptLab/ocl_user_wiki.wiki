@@ -6,7 +6,7 @@ The following terminologies are used throughout the OCL system.
 A user is  any one with authorized access to OCL who belongs to the family of stakeholders such as content curators, end-users, trainers, system designers or partners who relies on the platform to achieve a specific task.
 
 2. **Organization:**
-An organization is an entity that houses multiple users belong to the same health organization or group and share similar characteristics. Organizations in OCL have their own URL (e.g. [[http://www.openconceptlab.com/orgs/MyOrganization/]]). 
+An organization is an entity that houses multiple users belonging to the same health organization or group. Organizations in OCL have their own URL (e.g. [[http://www.openconceptlab.com/orgs/MyOrganization/]]). 
 3. **Repository:**
 A digital directory or storage space which houses related resources and their versions used to accomplish a specific goal.
 
