@@ -12,14 +12,14 @@ Downloading resources begins by first searching for the specific resource. Visit
 * Click on the ![Instance icon](http://i.imgur.com/iJf3056.png) icon to the right of the resource you want to select. Note that the number of active instances should be displayed next to the icon and should be at least 1
 
 ***
-![Specific Instance of Resource](http://i.imgur.com/w2iLjiN.png)
+![Specific Instance of Resource](http://i.imgur.com/Qbwmrj5.png)
 
 ***
 
 * On the specifics resource's detail page, click on the ![CSV icon](http://i.imgur.com/Hr0Vh8f.png) icon next to the search bar to begin the download
 
 ***
-![Search Results](http://i.imgur.com/Qbwmrj5.png)
+![Search Results](http://i.imgur.com/w2iLjiN.png)
 
 * 
 
