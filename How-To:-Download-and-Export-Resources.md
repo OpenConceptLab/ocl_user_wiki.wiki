@@ -8,7 +8,7 @@ Downloading resources begins by first searching for the specific resource. Visit
 * From your result set, click the ![Download CSV](http://i.imgur.com/3y1KGgm.png) icon located next to the search bar and choose **Formatted CSV.** 
 * Wait for the file to download and display your browser's download dialog. You can then choose to view or save the file in default CSV format on your computer
 
-### To download a specific resource from the result set:
+#### To download a specific resource from the result set:
 
 * From your search result set, click on the ![Instance icon](http://i.imgur.com/iJf3056.png) icon to the right of the resource you want to select. Note that the number of active instances should be displayed next to the icon and should be at least 1 (as indicated by the red arrow in the image below)
 
