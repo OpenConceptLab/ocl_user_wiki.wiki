@@ -1,6 +1,10 @@
 ####What are sources?
 Sources are packages of clinical concepts. OCL’s available sources include a curated health terminology dataset from our primary academic partner (the CIEL dictionary) and international standards such as ICD-10, SNOMED, WHO Indicator Registry, and US Meaningful Use Clinical Quality Indicators.
 
+####I have my own set of data elements- my own source- that my Ministry of Health/government/donor/network has mandated we collect.  Can I upload that source? How does OCL help me manage that source?
+
+Again, this gets to the core functionality of OCL.  Users can upload their proprietary sources to OCL, and then map them to internationally recognized standards. Mapping your terminology to standardized terminology increases the interoperability of data. 
+
 ####What does having access to the sources allow me to do?
 
 These pre-populated dictionaries and indicator registries allow users to subscribe to and utilize existing standards sets.  Once a user has subscribed to a source, they can search and subset the source.
