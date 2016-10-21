@@ -3,7 +3,8 @@
 First, let’s set up an account.
 
 * Direct your browser to www.openconceptlab.org
-* In the top right of the page, choose **Sign Up**
+* In the top right of the page, click on **Sign In**
+* In the drop down page, click on **Sign Up** below 
 * Enter your full name, desired username, e-mail address and password
 
 ***
