@@ -37,4 +37,4 @@ Now you can view your _source_ on your Organization profile.
 
 ***
 
-This completes the **Sources** tutorial. Head back to [[Working with Sources]] or continue to **[[Managing Concepts]]** tutorial. 
+This completes the **Sources** tutorial. Head back to [[Working with Sources]] or continue to **[[Working with Concepts]]** tutorial. 
