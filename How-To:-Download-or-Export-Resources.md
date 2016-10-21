@@ -31,4 +31,4 @@ Downloading resources begins by first searching for the specific resource. Visit
 
 ***
 
-Go back to [[Consuming OCL content]] to review or continue the tutorial with [[How To: View, Manage and Download Reports]].
+Go back to [[Searching and Using Dictionaries]] to review or continue the tutorial with [[How To: View, Manage and Download Reports]].
