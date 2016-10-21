@@ -9,7 +9,6 @@ The easiest way to learn how to use OCL is to follow the work through the docume
 
 1. [[Getting Started]] 
     * Definition of Terms
-    * Technical Requirements
     * User Account Basics
 2. [[Managing Content]]
     * Working with Sources
@@ -21,13 +20,14 @@ The easiest way to learn how to use OCL is to follow the work through the docume
     * Searching
         * Global Search
         * Repository Search
-    * Reports and Exporting
+    * Reports and Exports
         * How To: Download Search Results as formatted CSV
         * How To: Download Repository Version as formatted CSV
         * How To: Export Repository Version as fully-specified JSON
-5. [[Setting up an Organization]]
+4. [[Setting up an Organization]]
     * Creating Organization Profile
-    * Managing Teams
-6. [[Advanced Topics]]
+    * Managing Teams and Permissions
+5. [[Advanced Topics]]
+    * API Access
     * Subscribing to Sources with OpenMRS
 
