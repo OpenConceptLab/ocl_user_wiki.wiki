@@ -33,4 +33,4 @@ To conduct a repository search, you should be logged into your account
 ***
 
 
-Go back to [[Consuming OCL content]] to review or continue the tutorial with [[How To: Download or Export Sources]].
+Go back to [[Consuming OCL content]] to review or continue the tutorial with [[How To: Download or Export Resources]].
