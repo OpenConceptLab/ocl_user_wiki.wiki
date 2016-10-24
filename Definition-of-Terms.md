@@ -30,7 +30,7 @@ Relationships between Concepts from different Sources are shown through Mappings
 Collections are groups of mappings stored in OCL
 
 9. **Versions:**
+ Versions are unique editions or revisions of resources within the system. Multiple versions are created for version control purposes in order to avoid data loss and preserve integrity.
 
 
-
-Go back to [[Getting Started]] to review or continue to [[Technical Requirements]]
+Go back to [[Getting Started]] to review or continue to [[User Account Basics]]
