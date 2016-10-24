@@ -1,6 +1,3 @@
-## This page will be rewritten
-
-
 
 #### OCL is an open-source, cloud-based platform for collaborative terminology management. 
 
