@@ -6,10 +6,33 @@ Note: Sources are used to actually create or edit concepts and mappings. Refer t
 
 ## Creating a Collection
 
-* Navigate to your home page and click on **New User Collection** on the upper right corner of your page
+* Navigate to your home page and click on **New User Collection** on the upper right corner of your profile page
 
 ***
 ![New User Collection](http://i.imgur.com/SA2SWjG.png)
 
-***
-Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Versions]]. 
+Enter the information about the _Collection_ you are adding. 
+
+![add source info](http://i.imgur.com/s64RBsM.png)
+
+* Choose which **Type** of _Source_ you are adding. 
+
+![Imgur](http://i.imgur.com/xmQgAhS.jpg)
+
+* Set permissions for **Public Access** to the source (Note that owners can always edit a source):
+    * **View** (default) - Any users may view the source.
+    * **Edit** - Any user may edit the source.
+    * **None** - Only owners may view or edit the source. Note that this requires a premium account to OCL.
+
+![Imgur](http://i.imgur.com/7O5lUhO.jpg)
+
+* Create an **External ID** for the _source_. 
+* Choose the **Locale** you want to access the _source_ in. 
+* Indicate the **Supported Locales** for the _source_. 
+* Provide a **Description** of the _source_.
+* **Add** your _source_!
+
+Now you can view your _source_ on your Organization profile. 
+![Imgur](http://i.imgur.com/dsS7hHi.jpg)
+
+This completes the **Collections** tutorial. Next, check out the **[[Mapping Concepts]]** tutorial.  Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Versions]]. 
