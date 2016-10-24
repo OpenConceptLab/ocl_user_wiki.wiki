@@ -48,5 +48,5 @@ The easiest way to learn how to use OCL is to follow the work through the docume
 * Consumer
 
 
-## Other Stuff
-* CIEL License -- already done
+## Others
+* [[CIEL License]]
