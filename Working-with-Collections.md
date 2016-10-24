@@ -9,7 +9,7 @@ Note: Sources are used to actually create or edit concepts and mappings. Refer t
 * Navigate to your home page and click on **New User Collection** on the upper right corner of your profile page
 
 ***
-![New User Collection](http://i.imgur.com/SA2SWjG.png)
+![New User Collection](http://i.imgur.com/XPhM8G1.png)
 
 Enter the information about the _Collection_ you are adding. 
 
