@@ -2,7 +2,7 @@
 
 Members of an organization can edit any content owned by the organization. Organizations in OCL have their own URL (e.g. http://www.openconceptlab.com/orgs/MyOrganization/).
 
-#### Create an Organization
+## Create an Organization
 
 * To create an organization in OCL, choose "New Organization" from the "+" menu on the top-right:
 
@@ -25,6 +25,7 @@ Members of an organization can edit any content owned by the organization. Organ
 Use organizations to collaborate with other users. Any member of an organization can edit resources owned by the organization, regardless of who created it. For example, you can create a _Source_ that is owned by an organization you are a member of to allow other members of the organization to edit the source. Learn more about _Sources_ in the [[Adding and Managing Sources]] tutorial.
 
 
+## Managing Teams and Permissions
 #### Joining an organization
 
 An existing member of an Organization can add other users by going to the "Details" section of the organization profile page and selecting "Add Member".
@@ -36,4 +37,8 @@ Then, add the member.
 ![addamember](http://i.imgur.com/HREyXJB.jpg) 
 
 
-This completes the **Organization** tutorial.  Next, read the [[Adding and Managing Sources]] tutorial.
+#### Dealing with Permissions
+
+***
+
+This completes the **Organization** tutorial. To continue with more advanced material on APIs and importing content into OCL, read the [[Advanced Topics]] tutorial.
