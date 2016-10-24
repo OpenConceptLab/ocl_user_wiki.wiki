@@ -39,16 +39,17 @@ Go back to your Organization profile to view your _Collection_
 
 ## Managing a Collection
 
-Once you've added your Collection, you can **View** and **Edit** its Details, as well as **Delete** and **Retire** them.
+Once you've added your Collection, you can **View** and **Edit** its Details, as well as **Delete** it.
 
 * **To Edit** your _Collection_:
 
 * On your home page, click the collection you want to edit.
-* Click the **Gears** icon ![Gears Icon](http://i.imgur.com/laHw8W3.png)  next to Colection name to make edits to your collection.
+* Click the **Gears** icon ![Gears Icon](http://i.imgur.com/laHw8W3.png)  next to Collection name to make edits to your collection.
 * When done, click the **Update** button at the bottom of the form
 
 * **To Delete** the _Collection_, click the ![Trash Icon](http://i.imgur.com/zSd1Eu4.png) icon next to **Edit Collection**  and confirm your action
 
-* **To Retire** the _Collection_:
+***
+
 
 This completes the **Collections** tutorial. Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Versions]]. 
