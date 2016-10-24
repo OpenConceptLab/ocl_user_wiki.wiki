@@ -9,32 +9,26 @@ The easiest way to learn how to use OCL is to follow the work through the docume
 
 ## Overview
 * What is a Terminology Management Service? -- David to draft using existing content -- from TMS proposal
-* [[About OCL]] - done, David to review
-* [[Features]] - done, Jon to review
-* [[2015 Roadmap]] - Jon to update to 2017
-* [[OCL Community]] - Jon to update, and incorporate open-source community
-* Partnerships: CIEL, OpenMRS, OpenHIE, etc. -- jon to create
+* [[About OCL]]
+* [[Features]]
+* [[2015 Roadmap]]
+* [[OCL Community]]
+* [[Partnerships]]
 
-## Guides -- Jon to complete in November
-NOTE: Light-weight based on simple examples
-* Mapping a data collection instrument -- Ethiopia OPD Register -- Mapping to CIEL interface terminology to take advantage of mappings, remove ambiguity, etc.
-* Managing a data dictionary -- Ethiopia NCoD -- Govt managing an evolving dictionary over time, with multiple published versions, mapped to international standards
-* Modeling indicators -- Ethiopia HMIS
-
-## User Documentation -- David to finish drafting by end of October
+## User Documentation 
 1. [[Getting Started]]
-    * Definition of Terms
-    * User Account Basics
+    * [[Definition of Terms]]
+    * [[User Account Basics]]
 2. [[Managing Content]]
-    * Working with Sources
-    * Working with Concepts
-    * Mapping Concepts
-    * Working with Collections
-    * Working with Versions
+    * [[Working with Sources]]
+    * [[Working with Concepts]]
+    * [[Mapping Concepts]]
+    * [[Working with Collections]]
+    * [[Working with Versions]]
 3. [[Searching and Using Dictionaries]]
     * Searching
-        * Global Search
-        * Repository Search
+        * [[Global Search]]
+        * [[Repository Search]]
     * Reports and Exports
         * How To: Download Search Results as formatted CSV
         * How To: Download Repository Version as formatted CSV
