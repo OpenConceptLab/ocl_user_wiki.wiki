@@ -33,7 +33,7 @@ The easiest way to learn how to use OCL is to follow the work through the docume
         * [[How To: Download Search Results as Formatted CSV]]
         * [[How To: Download Repository Versions as Formatted CSV]]
         * [[How To: Export Repository Version as fully-specified JSON]]
-4. [[Setting up an Organization]]
+4. [[Working with Organizations]]
     * Creating Organization Profile
     * Managing Teams and Permissions -- Jon to do Permissions
 5. [[Advanced Topics]]
