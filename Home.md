@@ -34,18 +34,12 @@ The easiest way to learn how to use OCL is to follow the work through the docume
         * [[How To: Download Repository Versions as Formatted CSV]]
         * [[How To: Export Repository Version as fully-specified JSON]]
 4. [[Working with Organizations]]
-    * Creating Organization Profile
-    * Managing Teams and Permissions -- Jon to do Permissions
+    * [[Creating and Managing Organizations]]
+    * [[managing Teams and Permissions]]
 5. [[Advanced Topics]]
-    * API Access -- Jon
-    * Subscribing to Sources with OpenMRS -- simply use existing
-    * Importing Content in OCL -- Jon
-
-
-## User Roles -- TBD
-* Administrator
-* Curator
-* Consumer
+    * [[API Access]]
+    * [[Subscribing to Sources with OpenMRS]]
+    * [[Importing Content in OCL]]
 
 
 ## Others
