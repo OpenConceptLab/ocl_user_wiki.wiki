@@ -41,4 +41,4 @@ Then, add the member.
 
 ***
 
-This completes the **Organization** tutorial. To continue with more advanced material on APIs and importing content into OCL, read the [[Advanced Topics]] tutorial.
+Go back to [[Searching and Using Dictionaries]] or continue with [[Managing Teams and Permissions]]. This completes the **Organization** tutorial. To continue with more advanced material on APIs and importing content into OCL, read the [[Advanced Topics]] tutorial.
