@@ -12,4 +12,4 @@ Then, add the member.
 ## Dealing with Permissions
 ***
 
-Go back to [[Creating and managing Organizations]] or continue with more advanced material on APIs and importing content into OCL by reading the [[Advanced Topics]] tutorial.
+Go back to [[Creating and Managing Organizations]] or continue with more advanced material on APIs and importing content into OCL by reading the [[Advanced Topics]] tutorial.
