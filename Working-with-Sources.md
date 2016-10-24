@@ -1,14 +1,61 @@
-####What are sources?
+## What are sources?
 
 Sources get to the core of what OCL is all about. Sources are packages of clinical concepts. The most well known are internationally recognized packages of standardized terminology, like CIEL, SNOMED, ICD-10 and CPT. Sources can also be smaller packages: a Ministry of Health's government-mandated source of terms is an example.  
+
+## Creating a Source
+
+
+* Log into your OCL account
+* On your home page, click the **New User Source** link as shown below                                  
+
+***
+
+![New User Source](http://i.imgur.com/uwhluJk.png)
+
+* Enter the information about the _Source_ you are adding. 
+
+![add source info](http://i.imgur.com/65jhiKM.jpg)
+
+* Choose which **Type** of _Source_ you are adding. 
+
+![Imgur](http://i.imgur.com/xmQgAhS.jpg)
+
+* Set permissions for **Public Access** to the source (Note that owners can always edit a source):
+    * **View** (default) - Any users may view the source.
+    * **Edit** - Any user may edit the source.
+    * **None** - Only owners may view or edit the source. Note that this requires a premium account to OCL.
+
+![Imgur](http://i.imgur.com/7O5lUhO.jpg)
+
+* Create an **External ID** for the _source_. 
+* Choose the **Locale** you want to access the _source_ in. 
+* Indicate the **Supported Locales** for the _source_. 
+* Provide a **Description** of the _source_.
+* **Add** your _source_!
+
+Now you can view your _source_ on your Organization profile. 
+![Imgur](http://i.imgur.com/dsS7hHi.jpg)
+
+## Managing a Source
+
+Once you've added your Source, you can **View** and **Edit** Source Details, as well as **Delete** and **Retire** them.
+
+* **To Edit** your _Source_:
+
+* On your home page, click the source you want to edit.
+* Click the **Gears** icon ![Gears Icon](http://i.imgur.com/laHw8W3.png)  next to Source name to make edits to your source.
+* When done, click the **Update** button at the bottom of the form
+
+* **To Delete** the _Source_, click the ![Trash Icon](http://i.imgur.com/zSd1Eu4.png) icon next to **Edit Source**  and confirm your action
+
+* **To Retire** the _Source_:
 
 
 ####Want to learn more about sources? Go to All [[About Sources]]
 
-####Learn [[How To: Create, Edit, Delete and Retire Sources]]
-
-
 ***
 
-Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Concepts]].
+
+This completes the **Sources** tutorial. Head back to [[Managing Content]] or continue to **[[Working with Concepts]]** tutorial. 
+
 
