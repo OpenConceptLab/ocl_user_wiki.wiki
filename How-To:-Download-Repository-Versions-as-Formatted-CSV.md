@@ -1,6 +1,6 @@
 ## Downloading Repository Resources
 
-Downloading repository resources begins by conducting a repository search. You can review repository search [here](https://github.com/OpenConceptLab/ocl_user_wiki/RepositorySearch).
+Downloading repository resources begins by conducting a repository search. You can review repository search [here](https://github.com/OpenConceptLab/ocl_user_wiki/wiki/Repository-Search).
 
 
 * Conduct your repository search by specifying your search term or phrase
