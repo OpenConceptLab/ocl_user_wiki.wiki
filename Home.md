@@ -30,9 +30,9 @@ The easiest way to learn how to use OCL is to follow the work through the docume
         * [[Global Search]]
         * [[Repository Search]]
     * Reports and Exports
-        * How To: Download Search Results as formatted CSV
-        * How To: Download Repository Version as formatted CSV
-        * How To: Export Repository Version as fully-specified JSON -- Jon
+        * [[How To: Download Search Results as Formatted CSV]]
+        * [[How To: Download Repository Version as Formatted CSV]]
+        * [[How To: Export Repository Version as fully-specified JSON]]
 4. [[Setting up an Organization]]
     * Creating Organization Profile
     * Managing Teams and Permissions -- Jon to do Permissions
