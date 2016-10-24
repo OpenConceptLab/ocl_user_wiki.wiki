@@ -14,4 +14,4 @@ _**In this section: Learn how to define and manage content in OCL**_
 
 ***
 
-Go back to [[Home]] to review or continue the tutorial with [[Working with Organizations]].
+Go back to [[Home]] to review or continue the tutorial with [[Searching and Using Dictionaries]].
