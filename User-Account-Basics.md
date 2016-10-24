@@ -7,4 +7,4 @@
 * [[Resetting your Password]]
 
 
-Done with this section? You can learn more about exports, CSV downloads and searching on the [[Consuming OCL content]] page. or head back to [[Getting Started]]
+Done with this section? You can learn more about exports, CSV downloads and searching on the [[Managing Content]] page. or head back to [[Getting Started]]
