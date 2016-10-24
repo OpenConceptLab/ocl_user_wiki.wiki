@@ -9,7 +9,7 @@ Downloading repository resources begins by conducting a repository search. You c
 ***
 ![Resource Version ](http://i.imgur.com/DdlonRR.png)
 
-* Click the ![Download CSV](http://i.imgur.com/3y1KGgm.png) icon located to the right of the search bar and choose **Formatted CSV.** 
+* Click the ![Download CSV](http://i.imgur.com/Hr0Vh8f.png) icon located to the right of the search bar 
 
 ***
 ![Search Results](http://i.imgur.com/w2iLjiN.png)                                                                  
