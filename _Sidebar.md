@@ -1,4 +1,4 @@
-**OCL Overview**
+**Overview**
 * [[What is a Terminology Management Service?]]
 * [[About OCL]]
 * [[Features]]
