@@ -9,7 +9,7 @@
 1. [[Getting Started]]
 2. [[Managing Content]]
 4. [[Searching and Using Dictionaries]]
-5. [[Setting up an Organization]]
+5. [[Working with Organizations]]
 6. [[Advanced Topics]]
 7. [[Repository Versioning]]
 8. [[Exporting Repositories]]
