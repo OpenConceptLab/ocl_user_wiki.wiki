@@ -9,4 +9,4 @@
 
 ***
 
-Go back to [[Home]] to review or continue the tutorial with [[Managing Content]].
+Go back to [[Home]] to review or continue the tutorial with [[Working with Organizations]].
