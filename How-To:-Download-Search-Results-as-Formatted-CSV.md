@@ -1,8 +1,8 @@
-## Downloading Resources
+## Downloading Search Results 
 Downloading resources begins by first searching for the specific resource. Visit the tutorial on [[Global Search]] and [[Repository Search]] to review how to search for resources.
 
 
-### To download/export all the resources in your result set:
+### To download/export all the resources in your search result set:
 
 * Conduct your search by specifying your search term or phrase
 * From your result set (shown below), click the ![Download CSV](http://i.imgur.com/3y1KGgm.png) icon located next to the search bar and choose **Formatted CSV.** 
@@ -28,6 +28,7 @@ Downloading resources begins by first searching for the specific resource. Visit
 ***
 ![Search Results](http://i.imgur.com/w2iLjiN.png)
 
+* Wait for the file to download and display your browser's download dialog. You can then choose to view or save the file in default CSV format on your computer
 
 ***
 
