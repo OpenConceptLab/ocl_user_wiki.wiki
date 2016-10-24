@@ -15,24 +15,27 @@ Enter the information about the _Collection_ you are adding.
 
 ![add source info](http://i.imgur.com/s64RBsM.png)
 
-* Choose which **Type** of _Source_ you are adding. 
+* Choose which **Type** of _Collection_ you are adding. 
 
-![Imgur](http://i.imgur.com/xmQgAhS.jpg)
+![Imgur](http://i.imgur.com/QiqJUyv.png)
 
 * Set permissions for **Public Access** to the source (Note that owners can always edit a source):
     * **View** (default) - Any users may view the source.
     * **Edit** - Any user may edit the source.
     * **None** - Only owners may view or edit the source. Note that this requires a premium account to OCL.
 
-![Imgur](http://i.imgur.com/7O5lUhO.jpg)
+![Imgur](http://i.imgur.com/U80s2f9.png)
 
-* Create an **External ID** for the _source_. 
-* Choose the **Locale** you want to access the _source_ in. 
-* Indicate the **Supported Locales** for the _source_. 
-* Provide a **Description** of the _source_.
-* **Add** your _source_!
+* Create an **External ID** for the _collection_. 
+* Choose the **Locale** you want to access the _collection_ in. 
+* Indicate the **Supported Locales** for the _collection_. 
+* Provide a **Description** of the _collection_.
+* **Add** your _collection_!
 
-Now you can view your _source_ on your Organization profile. 
-![Imgur](http://i.imgur.com/dsS7hHi.jpg)
+Go back to your Organization profile to view your _Collection_
+![New Collection](http://i.imgur.com/k7K5pxS.png)
 
-This completes the **Collections** tutorial. Next, check out the **[[Mapping Concepts]]** tutorial.  Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Versions]]. 
+***
+
+
+This completes the **Collections** tutorial. Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Versions]]. 
