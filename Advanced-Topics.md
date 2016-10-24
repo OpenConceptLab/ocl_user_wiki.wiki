@@ -6,3 +6,6 @@
 * [[API Access]]
 * [[Subscribing to Sources with OpenMRS]]
 * [[Importing Content in OCL]]
+
+***
+Done? Go back [[Home]] to review or create an account on the live [OCL website](http://www.openconceptlab.org) to begin using OCL. Happy browsing!
