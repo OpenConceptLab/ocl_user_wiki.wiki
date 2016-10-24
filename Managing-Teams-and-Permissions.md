@@ -1,5 +1,4 @@
-## Managing Teams and Permissions
-#### Joining an organization
+## Joining an organization
 
 An existing member of an Organization can add other users by going to the "Details" section of the organization profile page and selecting "Add Member".
 
