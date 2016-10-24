@@ -9,4 +9,4 @@ Then, add the member.
 ![addamember](http://i.imgur.com/HREyXJB.jpg) 
 
 
-#### Dealing with Permissions
+## Dealing with Permissions
