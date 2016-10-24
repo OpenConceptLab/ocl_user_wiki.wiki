@@ -8,7 +8,7 @@ OCL is an open-source platform that enables organizations to use standardized te
 The easiest way to learn how to use OCL is to follow the work through the documentation in order:
 
 ## Overview
-* What is a Terminology Management Service? -- David to draft using existing content -- from TMS proposal
+* [[What is a Terminology Management Service?]]
 * [[About OCL]]
 * [[Features]]
 * [[2015 Roadmap]]
