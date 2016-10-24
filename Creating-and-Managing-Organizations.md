@@ -25,20 +25,12 @@ Members of an organization can edit any content owned by the organization. Organ
 Use organizations to collaborate with other users. Any member of an organization can edit resources owned by the organization, regardless of who created it. For example, you can create a _Source_ that is owned by an organization you are a member of to allow other members of the organization to edit the source. Learn more about _Sources_ in the [[Adding and Managing Sources]] tutorial.
 
 
-## Managing Teams and Permissions
-#### Joining an organization
+* **To Edit** your _Organization_:
 
-An existing member of an Organization can add other users by going to the "Details" section of the organization profile page and selecting "Add Member".
-
-![addamember](http://i.imgur.com/r4SUeXA.jpg)
-
-Then, add the member. 
-
-![addamember](http://i.imgur.com/HREyXJB.jpg) 
-
-
-#### Dealing with Permissions
+* On your home page, click the organization you want to edit.
+* Click the **Gears** icon ![Gears Icon](http://i.imgur.com/laHw8W3.png)  next to Organization name to make the relevant edits.
+* When done, click the **Update** button at the bottom of the form
 
 ***
 
-Go back to [[Searching and Using Dictionaries]] or continue with [[Managing Teams and Permissions]]. This completes the **Organization** tutorial. To continue with more advanced material on APIs and importing content into OCL, read the [[Advanced Topics]] tutorial.
+Go back to [[Working with Organizations]] or continue with [[Managing Teams and Permissions]]. 
