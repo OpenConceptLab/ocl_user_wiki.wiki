@@ -24,11 +24,8 @@ To conduct a global search:
 ***
 ![Search Results](http://i.imgur.com/Jh9yGhy.png)
 
-* To order your search results by different criteria, click the icon next to the ![Download icon](http://i.imgur.com/3y1KGgm.png) icon (shown below). 
+* To order your search results by different criteria, click the icon next to the ![Download icon](http://i.imgur.com/3y1KGgm.png) icon. There is the option to order by a number of criteria (as shown below)
 
-***
-
-There is the option to order by a number of criteria (as shown below)
 ***
 ![Order By](http://i.imgur.com/aIsYNGI.png)
 
