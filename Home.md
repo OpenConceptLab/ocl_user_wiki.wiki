@@ -35,7 +35,7 @@ The easiest way to learn how to use OCL is to follow the work through the docume
         * [[How To: Export Repository Version as fully-specified JSON]]
 4. [[Working with Organizations]]
     * [[Creating and Managing Organizations]]
-    * [[managing Teams and Permissions]]
+    * [[Managing Teams and Permissions]]
 5. [[Advanced Topics]]
     * [[API Access]]
     * [[Subscribing to Sources with OpenMRS]]
