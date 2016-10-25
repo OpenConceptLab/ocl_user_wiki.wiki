@@ -2,8 +2,8 @@
 * Add Overview
 
 ### Searching
-* [[Global Search]]
-* [[Repository Search]]
+* [[Global Search]] - Search across all public repositories owned by any user or organization
+* [[Repository Search]] - Search within a specific repository
 
 ### Reports and Exporting
 * [[How To: Download Search Results as Formatted CSV]]
