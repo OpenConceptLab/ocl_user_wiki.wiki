@@ -26,8 +26,11 @@ Review the source version details
 
 Once you've created your version, you can **Edit**, **Delete**, **Release**, or **Retire** your version.
 
-* **To Edit** your _Version_:
+* On the same page, edit your version by clicking the ![Edit Version icon](http://i.imgur.com/6ykY5Cu.png)  icon next to the version of the resource you want to edit. Include a description of the update to the version and click the **Update Source Version** button. 
 
-* On your home page, click the collection you want to edit.
-* Click the **Gears** icon ![Gears Icon](http://i.imgur.com/laHw8W3.png)  next to Collection name to make edits to your collection.
-* When done, click the **Update** button at the bottom of the form
+* To delete, click the ![Delete icon](http://i.imgur.com/zSd1Eu4.png) icon and confirm the action.
+
+***
+
+
+This completes the **Versions** tutorial. Go back to [[Managing Content]] to review or continue the tutorial with [[Searching and Using Dictionaries]]. 
