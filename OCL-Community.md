@@ -11,4 +11,4 @@ Join the [OCLDev Google Group](ocl-dev@googlegroups.com) to connect with other d
 
 ***
 
-Learn more about OCL's features at [[OCL Community]] or head back [[Home]]
+Done? Head back [[Home]] and review the User Documentation.
