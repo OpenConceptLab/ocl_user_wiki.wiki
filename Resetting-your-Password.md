@@ -18,4 +18,4 @@ You may want to reset your password for a variety of reasons. Perhaps you have f
 ***
 
 
-Go back to [[User Account Basics]] to review or continue the tutorial with [[Consuming OCL content]].
+Go back to [[User Account Basics]] to review or continue the tutorial with [[Managing Content]].
