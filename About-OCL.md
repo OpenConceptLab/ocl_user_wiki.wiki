@@ -5,7 +5,7 @@
 #### Use OCL to harmonize your health data across platforms and to enable interoperability, so that you can better use your health information to improve health.
 
 
-The aim of OCL is to increase liquidity of data across organizational boundaries by improving the usability of your data. Curated terminology resources. It gives users access to the most commonly used sources of health informatics codes. The platform allows users to map local concepts/codes to internationally standardized terminology, which makes data interoperable with more reporting systems.
+The aim of OCL is to increase liquidity of data across organizational boundaries by improving the usability of your data. It gives users access to the most commonly used sources of health informatics codes. The platform allows users to map local concepts/codes to internationally standardized terminology, which makes data interoperable with more reporting systems.
 
 Users can use OCL to facilitate dictionary harmonization, information exchange, and reuse of analytics tools and approaches. 
 
