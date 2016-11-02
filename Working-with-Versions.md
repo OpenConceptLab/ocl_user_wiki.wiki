@@ -1,7 +1,10 @@
 ## Overview
 **Versions** are editions or revisions of resources that are tracked to manage all changes to the resources over time. Sources, concepts, collections can all be versioned for resource change management purposes. 
 
-Versions are created to save the state of a resource's data at a specific point in time. A **Released** version indicates to users that a particular resource version is prepared for public consumption, while a **Retired** resource version indicates that it should no longer be used.
+Versions are created to save the state of a resource's data at a specific point in time. 
+
+A **Released** version indicates to users that a particular resource version is prepared for public consumption.
+A **Retired** resource version indicates that it should no longer be used.
 
 ## Creating a Version
 
