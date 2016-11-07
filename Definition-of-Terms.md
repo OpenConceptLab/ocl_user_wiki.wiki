@@ -11,7 +11,7 @@ An organization is an entity that houses multiple users belonging to the same he
 A digital directory or storage space which houses related resources and their versions used to accomplish a specific goal.
 
 4. **Concept:**
-A concept represents a unique idea usually represented as individual data elements. Concepts are typically found on data collection tools such as clinical data entry fields. An example would be community health mortality rate.
+A concept represents a unique idea usually represented as individual data elements. In data dictionaries, concepts are usually represented as data definitions, terminology or indicators. In the real world, concepts are typically found on data collection tools such as clinical data entry fields. An example would be community health mortality rate.
 
 5. **Dictionary:**
 Dictionaries are groups of concepts. An example is the Columbia International eHealth concept dictionary (CIEL)
