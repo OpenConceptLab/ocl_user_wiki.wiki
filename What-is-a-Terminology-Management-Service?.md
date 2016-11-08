@@ -1,4 +1,7 @@
-In the health and informatics space, management and adoption of evolving standards-based data dictionaries is complex and requires significant expertise. 
+In the health and informatics space, management and adoption of evolving standards-based data dictionaries is complex and requires significant expertise.
+ 
+![TMS icon](http://i.imgur.com/xoJJPHy.png)
+
 
 A **Terminology Management Service** (TMS) is an open-source software solution that exists to support health administrators in the most common data dictionary management activities. It  reduces ambiguity in data collection and reporting guidelines published by health authorities, simplifies, and encourages adoption of standards by stakeholders throughout the health system.
 
