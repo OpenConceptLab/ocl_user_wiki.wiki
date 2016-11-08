@@ -1,4 +1,6 @@
-![Searching icon](http://i.imgur.com/0AvjgJG.jpg?1)
+![Searching icon](http://i.imgur.com/0AvjgJG.jpg?2)
+
+_**In this section: Learn how to search for resources and export content from OCL**_ 
 
 Searching is key in OCL and helps to identify key resources. Searches can be conducted throughout the system (global search) or per repository (repository search) and have their own peculiarities. 
 
