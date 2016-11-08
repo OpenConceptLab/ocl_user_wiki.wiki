@@ -1,5 +1,8 @@
-### To Do
-* Add Overview
+![Searching icon](http://i.imgur.com/0AvjgJG.jpg?1)
+
+Searching is key in OCL and helps to identify key resources. Searches can be conducted throughout the system (global search) or per repository (repository search) and have their own peculiarities. 
+
+OCL also allows content to be exported in a number of formats (CSV or comma-separated-values and JSON - JavaScript Object Notation) for use with other systems. This is key to improving the interoperability of data cross multiple health systems.
 
 ### Searching
 * [[Global Search]] - Search across all public repositories owned by any user or organization
