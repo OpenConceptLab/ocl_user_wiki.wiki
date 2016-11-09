@@ -12,6 +12,7 @@ You may want to reset your password for a variety of reasons. Perhaps you have f
 
 * Enter the email address you signed up with and click the **Reset My Password** button. 
 * You should receive an email in your mail account. Follow the instructions to reset your account. 
+* Check your SPAM inbox for the confirmation email if it fails to arrive after 5 minutes
 
 
 
