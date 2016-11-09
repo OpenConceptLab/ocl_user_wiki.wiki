@@ -15,13 +15,15 @@ First, let’s set up an account.
                                              
 * An e-mail will be sent to your email Inbox
 * Follow the link in the email to confirm your e-mail address and activate your account
+* If you do not receive the confirmation email in your inbox after a few minutes, check your SPAM inbox.
 
 
 ***
 _**Tips on choosing good credentials:**_
 * As much as possible use a corporate email account and not your personal email address
 * Choose good, strong passwords that you can remember but that are not easily identifiable by a third party.
-* Change your password frequently to minimize the risk of compromise. 
+* Change your password frequently to minimize the risk of compromise; changing it once every month is a good practice.
+* Your username should be different from your password. 
 
 ***
  
