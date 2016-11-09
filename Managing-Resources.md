@@ -1,14 +1,17 @@
 ![Managing Content](http://i.imgur.com/fjycvHU.png)
 
-_**In this section: Learn how to define and manage content in OCL**_ 
+_**In this section: Learn how to define and manage resources in OCL**_ 
 
+## Repositories
 ### [[Working with Sources]]
 
-### [[Working with Concepts]]
+### [[Working with Collections]]
 
+
+## Content
 ### [[Mapping Concepts]]
 
-### [[Working with Collections]]
+### [[Working with Concepts]]
 
 ### [[Working with Versions]]
 
