@@ -18,5 +18,11 @@ First, let’s set up an account.
 
 
 ***
+_**Tips on choosing good credentials:**_
+* As much as possible use a corporate email account and not your personal email address
+* Choose good, strong passwords that you can remember but that are not easily identifiable by a third party.
+* Change your password frequently to minimize the risk of compromise. 
 
+***
+ 
 Go back to [[User Account Basics]] to review or continue the tutorial with [[Understanding Public Access Modes and Membership Rights]].
