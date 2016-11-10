@@ -9,9 +9,9 @@ _**In this section: Learn how to define and manage resources in OCL**_
 
 
 ## Content
-### [[Mapping Concepts]]
-
 ### [[Working with Concepts]]
+
+### [[Mapping Concepts]]
 
 ### [[Working with Versions]]
 
