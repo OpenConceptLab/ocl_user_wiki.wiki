@@ -8,7 +8,7 @@
 **The Nuts and Bolts**
 
 1. [[Getting Started]]
-2. [[Managing Content]]
+2. [[Managing Resources]]
 4. [[Searching and Using Dictionaries]]
 5. [[Working with Organizations]]
 6. [[Advanced Topics]]
