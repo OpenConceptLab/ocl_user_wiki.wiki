@@ -22,10 +22,11 @@ by Automated count” and can report the data in multiple formats.
 
 ####_Open Concept Lab (OCL) is an example of a Terminology Management Service designed to support collaborative management, use, and distribution of data dictionaries._
 
-***
-![Back icon](http://i.imgur.com/mrjpoWA.png) [[About]] or head back [[Home]]
 
-
-
-To do:
+#### To do:
 * Add link to OpenHIE TS Implementers Guide
+
+
+***
+
+![Back icon](http://i.imgur.com/mrjpoWA.png) [[Home]]                                                                                                             [[About OCL]]![Forward icon](http://i.imgur.com/XrOWTZL.jpg)
