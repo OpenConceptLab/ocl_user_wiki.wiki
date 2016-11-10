@@ -23,7 +23,7 @@ by Automated count” and can report the data in multiple formats.
 ####_Open Concept Lab (OCL) is an example of a Terminology Management Service designed to support collaborative management, use, and distribution of data dictionaries._
 
 ***
-Learn more about OCL at [[About OCL]] or head back [[Home]]
+![Back icon](http://i.imgur.com/mrjpoWA.png) [[About]] or head back [[Home]]
 
 
 
