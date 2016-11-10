@@ -17,9 +17,9 @@ A concept represents a unique idea usually represented as individual data elemen
 Dictionaries are groups of concepts. An example is the Columbia International eHealth concept dictionary (CIEL)
 
 6. **Source:**
-Sources are versioned repositories. Sources are created and owned by organization and groups (ICD-10, SNOMED, country-specific health terminology sets). 
+Sources are versioned repositories of concepts (e.g. terms, measures, or indicators) and mappings. Sources are used to create and edit concepts and mappings. Examples of sources include an OpenMRS concept dictionary (e.g. CIEL, AMPATH, PIH). Sources are created and owned by organization and groups (ICD-10, SNOMED, country-specific health terminology sets). 
 
-7. **Internal and external mapping:**
+7. **Mappings: Internal and External**
 Relationships between Concepts from different Sources are shown through Mappings. 
 
   Internal mappings relate one concept (the reference concept) to another concept (the destination concept) from a Source stored in OCL (e.g. to map two Concepts that are both in CIEL)
