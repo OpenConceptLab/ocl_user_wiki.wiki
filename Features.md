@@ -24,4 +24,3 @@
 ***
 
 ![Back icon](http://i.imgur.com/mrjpoWA.png) [[About OCL]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[2015 Roadmap]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg)
-Learn more about OCL's features at [[2015 Roadmap]] or head back [[Home]]
