@@ -17,12 +17,14 @@ The easiest way to learn how to use OCL is to follow the work through the docume
 1. [[Getting Started]]
     * [[Definition of Terms]]
     * [[User Account Basics]]
-2. [[Managing Content]]
-    * [[Working with Sources]]
-    * [[Working with Concepts]]
-    * [[Mapping Concepts]]
-    * [[Working with Collections]]
-    * [[Working with Versions]]
+2. [[Managing Resources]]                                                                                             
+   * Repositories:
+      * [[Working with Sources]]
+      * [[Working with Collections]]                                                                           
+   * Content:
+      * [[Working with Concepts]]
+      * [[Mapping Concepts]]
+      * [[Working with Versions]]
 3. [[Searching and Using Dictionaries]]
     * Searching
         * [[Global Search]]
