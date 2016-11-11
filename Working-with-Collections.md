@@ -51,7 +51,7 @@ Once you've added your Collection, you can **View** and **Edit** its details as 
 
 
 ## Deleting a Collection
-To delete a collection completely:
+To **Delete** a _Collection_ completely:
 
 * Click the ![Trash Icon](http://i.imgur.com/zSd1Eu4.png) icon next to **Edit Collection**
 * You will be prompted to confirm your action
