@@ -2,9 +2,9 @@
 
 * In your user profile, select the _Source_ you want to add a _Concept_ to. 
 
-![choose source](http://i.imgur.com/bXGRJ8q.jpg)
+![choose source](http://i.imgur.com/5bpcJSy.png)
 
-* Select "Add Concept". 
+* Select "+ New Concept". 
 
 ![addconcept](http://i.imgur.com/Qhghaui.jpg)
 
