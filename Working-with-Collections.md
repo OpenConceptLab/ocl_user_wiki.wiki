@@ -4,7 +4,7 @@
 Examples of collections include a subset of ICD-10, a diabetes value set, or a Community Maternal-Child Starter Set. Concepts and mappings are added into a collection by creating references. Multiple references may be combined to build the desired set of concepts and mappings.
 
 Using OCL to create Collections of concepts of allows users to make customized lists of standardized terminology to most efficiently serve their terminology management needs in various departments, domains, projects, etc. 
-Note: Sources are used to actually create or edit concepts and mappings. Refer to [[Adding and Managing Sources]] for more information.
+Note: 
 
 ## Creating a Collection
 
@@ -53,5 +53,4 @@ Once you've added your Collection, you can **View** and **Edit** its Details, as
 
 ***
 
-
-This completes the **Collections** tutorial. Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Versions]]. 
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Working with Sources]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Working with Concepts]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
