@@ -26,5 +26,4 @@ _**Tips on choosing good credentials:**_
 * Your username should be different from your password. 
 
 ***
- 
-Go back to [[User Account Basics]] to review or continue the tutorial with [[Understanding Public Access Modes and Membership Rights]].
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[User Account Basics]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Understanding Public Access Modes and Membership Rights]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2) 
