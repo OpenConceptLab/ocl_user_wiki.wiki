@@ -51,13 +51,6 @@ Once you've added your Source, you can **View** and **Edit** Source Details as n
 * When done, click the **Update** button at the bottom of the form
 
 
-## Retiring a Source
-Occasionally, you may want to retire a source, particularly if all of its content becomes outdated or deprecated. This may be preferred to completely deleting the source from OCL. 
-
-* **To Retire** your _Source_:
-
-
-
 ## Deleting a Source
 In few instances you may want to delete a source completely, particularly if it was erroneously created. OCL allows you to do this:
 
