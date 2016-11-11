@@ -40,9 +40,9 @@ Sources are used to create and edit concepts and mappings. Examples of sources i
 Now you can view your _source_ on your Organization profile. 
 ![Imgur](http://i.imgur.com/dsS7hHi.jpg)
 
-## Managing a Source
+## Editing a Source
 
-Once you've added your Source, you can **View** and **Edit** Source Details, as well as **Delete** and **Retire** them.
+Once you've added your Source, you can **View** and **Edit** Source Details as needed.
 
 * **To Edit** your _Source_:
 
@@ -50,16 +50,24 @@ Once you've added your Source, you can **View** and **Edit** Source Details, as 
 * Click the **Gears** icon ![Gears Icon](http://i.imgur.com/laHw8W3.png)  next to Source name to make edits to your source.
 * When done, click the **Update** button at the bottom of the form
 
-* **To Delete** the _Source_, click the ![Trash Icon](http://i.imgur.com/zSd1Eu4.png) icon next to **Edit Source**  and confirm your action
+## Retiring a Source
+Occasionally, you may want to retire a source, particularly if all of its content becomes outdated or deprecated. This may be preferred to completely deleting the source from OCL. 
 
-* **To Retire** the _Source_:
+* **To Retire** your _Source_:
 
 
-####Want to learn more about sources? Go to All [[About Sources]]
+## Deleting a Source
+In few instances you may want to delete a source completely, particularly if it was erroneously created. OCL allows you to do this:
+
+* **To Delete** your _Source_:
+
+* Click the ![Trash Icon](http://i.imgur.com/zSd1Eu4.png) icon next to **Edit Source**
+* You will be prompted to confirm your action
+* Delete as appropriate
+
+####Want to learn more about sources? Go to All [[About Sources]]                                                    
+This completes the *Sources** tutorial.
 
 ***
 
-
-This completes the **Sources** tutorial. Head back to [[Managing Content]] or continue to **[[Working with Concepts]]** tutorial. 
-
-
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Managing Resources]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Working with Collections]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
