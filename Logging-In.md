@@ -15,4 +15,4 @@ _**After signing up for OCL you must confirm your email address before logging i
 
 ***
 
-![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Understanding Public Access Modes and Membership Rights]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Resetting your Password]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Understanding Public Access Modes and Membership Rights]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Resetting your Password]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
