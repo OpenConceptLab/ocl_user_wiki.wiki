@@ -8,4 +8,5 @@ _**Ok, I want to learn more: how do I get started?**_
 * [[User Account Basics]] - How do I sign up and sign into my account?
 
 
-Done? Move to the next step in the tutorial on [[Managing Content]]. Or head back [[Home]]
+
+Done? Move to the next step in the tutorial on [[Managing Resources]]. Or head back [[Home]]
