@@ -61,7 +61,7 @@ In few instances you may want to delete a source completely, particularly if it 
 * Delete as appropriate
 
 ####Want to learn more about sources? Go to All [[About Sources]]                                                    
-This completes the *Sources** tutorial.
+This completes the **Sources** tutorial.
 
 ***
 
