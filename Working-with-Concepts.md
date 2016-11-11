@@ -10,12 +10,12 @@
 
 ![addingconcept](http://i.imgur.com/HMQ02E4.png)
 
-* Once you fill in all the details, click **Create Concept** to create your new concept.
+* Once you fill in all the details, click **Create Concept** to add your new concept.
 
 ***
 
 ##Managing Concepts
-Once you've added your _Concept_, you can view **Concept Details**, any **Mappings**, and the revision **History**.
+Once you've added your _Concept_, you can view **Concept Details**, any **Mappings**, and the concept's revision **History**.
 
 * **Concept Details** is where you can add synonyms to the _Concept_, add a _Description_, and add any _Extra_ information. Access this page by clicking on the **Details** tab on the concepts page
 
@@ -27,6 +27,6 @@ Once you've added your _Concept_, you can view **Concept Details**, any **Mappin
 
 * **Concept History** allows you to see when the _Concept_ was added, and the timestamp of any updates that have been made
 
-![history](http://i.imgur.com/p9IMJAH.jpg) 
+![history](http://i.imgur.com/VKqiXYY.png) 
 
 This concludes the **Creating Concepts** Tutorial. Go back to [[Managing Content]] to review or continue the tutorial with [[Mapping Concepts]]. 
