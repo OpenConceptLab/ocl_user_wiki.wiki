@@ -29,4 +29,8 @@ Once you've added your _Concept_, you can view **Concept Details**, any **Mappin
 
 ![history](http://i.imgur.com/VKqiXYY.png) 
 
+
+***
+
+
 This concludes the **Creating Concepts** Tutorial. Go back to [[Managing Content]] to review or continue the tutorial with [[Mapping Concepts]]. 
