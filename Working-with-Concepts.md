@@ -33,4 +33,8 @@ Once you've added your _Concept_, you can view **Concept Details**, any **Mappin
 ***
 
 
-This concludes the **Creating Concepts** Tutorial. Go back to [[Managing Content]] to review or continue the tutorial with [[Mapping Concepts]]. 
+This concludes the **Creating Concepts** Tutorial. 
+
+***
+
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Working with Collections]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Working with Concepts]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
