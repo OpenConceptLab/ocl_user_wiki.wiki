@@ -6,7 +6,7 @@ Members of an organization can edit any content owned by the organization. Organ
 
 * To create an organization in OCL, choose "New Organization" from the "+" menu on the top-right:
 
-![add org](http://i.imgur.com/sIOma6g.jpg)
+![add org](http://i.imgur.com/818mV9q.png)
 
 * Enter your new Organization's information. Note that the **short** name you give your organization is used in your organization's URL, so choose something short and recognizable. For example: 
     - **Organization, Short Name:** CIEL
@@ -24,8 +24,9 @@ Members of an organization can edit any content owned by the organization. Organ
 
 Use organizations to collaborate with other users. Any member of an organization can edit resources owned by the organization, regardless of who created it. For example, you can create a _Source_ that is owned by an organization you are a member of to allow other members of the organization to edit the source. Learn more about _Sources_ in the [[Adding and Managing Sources]] tutorial.
 
+***
 
-* **To Edit** your _Organization_:
+#### **To Edit** your _Organization_:
 
 * On your home page, click the organization you want to edit.
 * Click the **Gears** icon ![Gears Icon](http://i.imgur.com/laHw8W3.png)  next to Organization name to make the relevant edits.
