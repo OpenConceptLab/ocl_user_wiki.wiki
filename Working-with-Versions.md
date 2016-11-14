@@ -19,7 +19,7 @@ A **Retired** resource version indicates that it should no longer be used.
 
 ![add source version](http://i.imgur.com/TxfL2AH.png)
 
-* **Add** your _version_!
+* **Add** your Source _version_!
 
 Review the source version details 
 ![Version Created](http://i.imgur.com/nh9PLO0.png)
@@ -28,7 +28,7 @@ Review the source version details
 
 ## Managing a Version
 
-Once you've created your version, you can **Edit**, **Delete**, **Release**, or **Retire** your version. The Edit and Delete functions for versions operate much like for Concepts and for Sources.
+Once you've created your resource version, you can **Edit**, **Delete**, **Release**, or **Retire** your version. The Edit and Delete functions for versions operate much like that of Concepts and Sources.
 
 ## To Release or Retire a Version
 * Click the resource you want from the home page or after a search. Click the **Versions** tab
@@ -40,4 +40,3 @@ This completes the **Versions** tutorial.
 ***
 
 ![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Mapping Concepts]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Searching and using Dictionaries]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
-Go back to [[Managing Content]] to review or continue the tutorial with [[Searching and Using Dictionaries]]. 
