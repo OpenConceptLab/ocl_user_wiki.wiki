@@ -31,4 +31,4 @@ To conduct a global search:
 
 ***
 
-Go back to [[Searching and Using Dictionaries]] to review or continue the tutorial with [[Repository Search]].
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Searching and Using Dictionaries]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Repository Search]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)utorial with [[Repository Search]].
