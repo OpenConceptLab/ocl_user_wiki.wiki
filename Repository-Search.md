@@ -1,4 +1,8 @@
-**Repository search** involves searching within a specific resource directory (such as a concept, source, or collection) for a specific instance. An example would be searching for.
+**Repository search** involves searching within a specific resource directory (such as a concept, source, or collection) for a specific instance. An example would be searching for:
+* The contraceptive acceptance rate in the _HSTP-Indicators_ sources repository
+* Version 1.1.2 of the _Disease Classifications_ source for a particular organization in the system
+
+Repository search allows you to do this and further filter your results to meet your specific search needs.
 
 To conduct a repository search, you should be logged into your account
 
@@ -7,7 +11,7 @@ To conduct a repository search, you should be logged into your account
 
 ***
 
-![Respository Search  - Concept](http://i.imgur.com/AxAC18w.png) 
+![Repository Search  - Concept](http://i.imgur.com/AxAC18w.png) 
 
 ***
                               
