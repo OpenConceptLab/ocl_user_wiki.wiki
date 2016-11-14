@@ -30,11 +30,18 @@ Once you've added your _Concept_, you can view **Concept Details**, any **Mappin
 
 ![history](http://i.imgur.com/VKqiXYY.png) 
 
-
 ***
 
 
-This concludes the **Creating Concepts** Tutorial. 
+## Retiring a Concept
+You may want do away with a concept for a number of reasons. In these instances, OCL allows you to do this in a process called _Retiring_. Retiring excludes the resource from further analysis and subsequent search results. 
+
+* **To Retire** your _Concept_:
+
+* Click the ![Trash Icon](http://i.imgur.com/zSd1Eu4.png) icon next to **Edit Concept**
+* You will be prompted to confirm your action
+* You will also need to provide a reason for retiring the concept in the text field below.
+* Retire the concept
 
 ***
 
