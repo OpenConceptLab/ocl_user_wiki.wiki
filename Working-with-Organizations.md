@@ -8,4 +8,4 @@ _**In this section: Learn how to create organizations and manage their resources
 
 ***
 
-![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Searching and Using Dictionariess]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating and Managing Organizations]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Searching and Using Dictionaries]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating and Managing Organizations]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
