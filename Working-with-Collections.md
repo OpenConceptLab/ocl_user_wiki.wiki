@@ -32,7 +32,7 @@ Enter the information about the _Collection_ you are adding.
 * Choose the **Locale** you want to access the _collection_ in. 
 * Indicate the **Supported Locales** for the _collection_. 
 * Provide a **Description** of the _collection_.
-* **Add** your _collection_!
+* **Add** your _collection_
 
 Go back to your Organization profile to view your _Collection_
 ![New Collection](http://i.imgur.com/k7K5pxS.png)
