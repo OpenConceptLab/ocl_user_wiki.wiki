@@ -22,7 +22,7 @@ OCL also allows users to map _Concepts_ from _Sources_ stored in OCL to _Concept
 * Select the Internal button, and enter the details of the _Mapping_, including _Map Type_
 ![mappingdetails](http://i.imgur.com/5b0WV22.jpg)
 
-* Enter the url of the _Concept_ you are mapping to (the destination concept). This is a url from a _Source_ stored within OCL. JON- how will they get this without navigating away from this page??
+* Enter the url of the _Concept_ you are mapping to (the destination concept). This is a url from a _Source_ stored within OCL. 
 ![mappingurl](http://i.imgur.com/U9oup9p.jpg)
 
 #EXTERNAL MAPPINGS
