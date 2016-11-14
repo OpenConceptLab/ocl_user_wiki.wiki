@@ -37,5 +37,7 @@ Once you've created your version, you can **Edit**, **Delete**, **Release**, or 
 
 This completes the **Versions** tutorial. 
 
+***
 
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Mapping Concepts]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Searching and using Dictionaries]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
 Go back to [[Managing Content]] to review or continue the tutorial with [[Searching and Using Dictionaries]]. 
