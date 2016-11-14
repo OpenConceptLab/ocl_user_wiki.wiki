@@ -1,5 +1,5 @@
 **Users can create new _Concepts_ in OCL.**                                                         
-As defined earlier, concepts are usually represented as data definitions, terminologies or indicators in data dictionaries. They depict how data elements (such as diagnosis, laboratory tests, or symptoms) or another data element with its metadata, such as a code, data type, length, synonyms, etc. OCL helps you model this kind of data in the system. 
+As defined earlier, concepts are usually represented as data definitions, terminologies or indicators in data dictionaries. They depict how data elements (such as diagnosis, laboratory tests, or symptoms) or another data element with its metadata, such as a code, data type, length, or synonym are modeled in OCL. 
 
 * In your user profile, select the _Source_ you want to add a _Concept_ to. 
 
