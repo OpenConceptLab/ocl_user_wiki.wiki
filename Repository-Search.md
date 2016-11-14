@@ -36,5 +36,4 @@ To conduct a repository search, you should be logged into your account
 
 ***
 
-
-Go back to [[Searching and Using Dictionaries]] to review or continue the tutorial with [[How To: Download Search Results as formatted CSV]].
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Global Search]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[How To: Download Searh Results as formatted CSV]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
