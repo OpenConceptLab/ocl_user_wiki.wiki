@@ -16,5 +16,4 @@ OCL also allows content to be exported in a number of formats (CSV or comma-sepa
 * [[How To: Export Repository Version as fully-specified JSON]]
 
 ***
-
-Go back to [[Home]] to review or continue the tutorial with [[Working with Organizations]].
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Managing Resources]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Working with Organizations]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
