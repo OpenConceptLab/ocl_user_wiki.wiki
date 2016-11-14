@@ -32,4 +32,4 @@ Downloading resources begins by first searching for the specific resource. Visit
 
 ***
 
-Go back to [[Searching and Using Dictionaries]] to review or continue the tutorial with [[How To: View, Manage and Download Reports]].
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Repository Search]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[How To: View, Manage and Download Reports]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
