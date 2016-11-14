@@ -44,5 +44,4 @@ To _Map_ one _Concept_ (the reference concept) to another _Concept_ (the destina
 
 
 ***
-
-Go back to [[Managing Content]] to review or continue the tutorial with [[Working with Collections]]. 
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Working with Concepts]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Working with Versions]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
