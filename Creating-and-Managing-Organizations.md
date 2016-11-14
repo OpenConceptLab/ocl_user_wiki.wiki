@@ -34,4 +34,4 @@ Use organizations to collaborate with other users. Any member of an organization
 
 ***
 
-![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Working with Organizations]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Managing Teams and Permissions]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[Working with Organizations]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Managing Teams and Permissions]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
