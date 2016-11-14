@@ -1,4 +1,4 @@
-![Searching icon](http://i.imgur.com/0AvjgJG.jpg?2)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Searching icon](http://i.imgur.com/0AvjgJG.jpg?2)
 
 _**In this section: Learn how to search for resources and export content from OCL**_ 
 
