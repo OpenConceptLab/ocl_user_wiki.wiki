@@ -28,13 +28,14 @@ Review the source version details
 
 ## Managing a Version
 
-Once you've created your version, you can **Edit**, **Delete**, **Release**, or **Retire** your version.
+Once you've created your version, you can **Edit**, **Delete**, **Release**, or **Retire** your version. The Edit and Delete functions for versions operate much like for Concepts and for Sources.
 
-* On the same page, edit your version by clicking the ![Edit Version icon](http://i.imgur.com/6ykY5Cu.png)  icon next to the version of the resource you want to edit. Include a description of the update to the version and click the **Update Source Version** button. 
+## To Release or Retire a Version
+* Click the resource you want from the home page or after a search. Click the **Versions** tab
+* On the same page, check the respective checkbox (Release or Retire) next to the resource
+* In the case of Retiring, you may need to provide the reason for the action.
 
-* To delete, click the ![Delete icon](http://i.imgur.com/zSd1Eu4.png) icon on the same page and confirm the action.
-
-***
+This completes the **Versions** tutorial. 
 
 
-This completes the **Versions** tutorial. Go back to [[Managing Content]] to review or continue the tutorial with [[Searching and Using Dictionaries]]. 
+Go back to [[Managing Content]] to review or continue the tutorial with [[Searching and Using Dictionaries]]. 
