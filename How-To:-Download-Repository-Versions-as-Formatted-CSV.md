@@ -20,4 +20,4 @@ This concludes the tutorial on downloading repository versions.
 
 ***
 
-![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[How To: Download Search Results as Formatted CSV]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[How To: Export Repository Versions as fully-qualified JSON]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
+![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[How To: Download Search Results as Formatted CSV]]&nbsp;&nbsp;[[How To: Export Repository Versions as fully-qualified JSON]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
