@@ -27,9 +27,9 @@ The following terminologies are used throughout the OCL system.
 7. **Mappings: Internal and External**
 Relationships between Concepts from different Sources are shown through Mappings. 
 
-   ![Internal Mapping icon](http://i.imgur.com/I7Atcz0.jpg) Internal mappings relate one concept (the reference concept) to another concept (the destination concept) from a Source stored in OCL (e.g. to map two Concepts that are both in CIEL)
+   ![Internal Mapping icon](http://i.imgur.com/I7Atcz0.jpg) **Internal mappings** relate one concept (the reference concept) to another concept (the destination concept) from a Source stored in OCL (e.g. to map two Concepts that are both in CIEL)
 
-  ![Mapping External icon](http://i.imgur.com/P99Aixk.jpg) External mappings relate one concept to another concept from a source stored outside OCL (e.g. to map a Concept from CIEL to a Concept in RxNorm)
+  ![Mapping External icon](http://i.imgur.com/P99Aixk.jpg) **External mappings** relate one concept to another concept from a source stored outside OCL (e.g. to map a Concept from CIEL to a Concept in RxNorm)
 
 8. ![Collections icon](http://i.imgur.com/tyOdkv6.jpg) **Collection:**
     * Collections are groups of mappings stored in OCL
