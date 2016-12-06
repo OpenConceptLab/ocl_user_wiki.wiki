@@ -1,17 +1,13 @@
-![Open Concept Lab](http://www.openconceptlab.com/static/images/ocl-logo.png "Open Concept Lab")
-
-
-Welcome to the **Open Concept Lab** wiki! OCL is an open-source platform that enables organizations to use standardized terminology to increase the interoperability of their data. Check out the [OCL Home](http://www.openconceptlab.com/) for more background.
-
-The easiest way to learn how to use OCL is to follow the work through the documentation in order:
+The **Open Concept Lab** is an open-source platform for collaborative terminology management. OCL helps organizations to develop and use standardized terminology to increase the value and interoperability of their data. OCL offers two types of documentation:
+* [OCL User Guide](https://github.com/OpenConceptLab/ocl_user_wiki/wiki/) (this site) provides an overview and walks you through consuming, managing, and administering data dictionaries.
+* [OCL API Documentation](https://github.com/OpenConceptLab/oclapi/wiki/) provides technical details of OCL and provides instructions for accessing OCL programmatically through the API.
 
 ## Overview
-* [[What is a Terminology Management Service?]]
 * [[About OCL]]
-* [[Features]]
-* [[2015 Roadmap]]
+* [[OCL Features]]
+* [[What is a Terminology Management Service?]]
+* [[OCL 2017 Roadmap]]
 * [[OCL Community]]
-* [[Partnerships]]
 
 ## User Documentation 
 1. [[Getting Started]]
@@ -40,7 +36,3 @@ The easiest way to learn how to use OCL is to follow the work through the docume
     * [[API Access]]
     * [[Subscribing to Sources with OpenMRS]]
     * [[Importing Content in OCL]]
-
-
-## Others
-* [[CIEL License]]
