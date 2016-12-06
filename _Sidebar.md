@@ -1,8 +1,8 @@
 **Overview**
-* [[What is a Terminology Management Service?]]
 * [[About OCL]]
-* [[Features]]
-* [[2015 Roadmap]]
+* [[OCL Features]]
+* [[What is a Terminology Management Service?]]
+* [[OCL 2017 Roadmap]]
 * [[OCL Community]]
 
 **The Nuts and Bolts**
@@ -18,5 +18,5 @@
 **Integration**
 * [[Subscribing to Sources with OpenMRS]]
 
-**CIEL**
+**Other**
 * [[CIEL Legal Terms and License]]
