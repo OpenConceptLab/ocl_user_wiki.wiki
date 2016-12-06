@@ -1,27 +1,18 @@
 ### Manage terminology in the cloud
-
-* Community-driven terminology management. 
-* Massive amounts of collaborative resource sharing and editing!
-* Lower costs by getting rid of unnecessary local terminology servers- OCL provides access to all major terminologies such as SNOMED, ICD 9 and 10, CPT and more.
-* Plus, hundreds of custom dictionaries and created information models ranging from Community-based Pregnancy Screening to Oncology. 
+* Lower costs by getting rid of unnecessary local terminology servers and benefit from the entire OCL community.
+* Access pre-loaded dictionaries, such as the [Columbia International eHealth Laboratory's interface terminology](https://openconceptlab.org/orgs/CIEL/sources/CIEL/concepts/), or other custom content ranging from the OpenMRS Starter Set to domain-specific subsets.
 
 ### One source for terminology up to indicators
-
-* Indicators, clinical quality measures and terminology can be managed- all in one place. 
+* Indicators, quality measures, terminology -- or any definition -- can all be managed in one place.
 
 ### Collaborative by design
-
 * Open Concept Lab is the first cloud-based global collaborative project to make the benefit of health information standards available to health systems and implementers everywhere. 
+* Learn from other experts or adapt an existing source to meet your own needs. No more re-inventing the wheel!
 * Collaboration within projects and across the organizations and countries is essential to reducing duplicative efforts, lowering costs, and improving health for patients all over the world.
 
 ### Preferentially focused on the developing world
-
 * Terminology standards benefit health systems globally, but there is an acute need to lower barriers to adopting health informatics best practices in the low- and middle-income countries.
 
 ### Powerful APIs
-
-* Integrate Open Concept Lab directly into your infrastructure using OCL's powerful APIs.
-
-***
-
-![Back icon](http://i.imgur.com/mrjpoWA.png?2) [[About OCL]] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[2015 Roadmap]] ![Forward icon](http://i.imgur.com/XrOWTZL.jpg?2)
+* Integrate Open Concept Lab directly into your infrastructure using [OCL's powerful APIs](https://github.com/OpenConceptLab/oclapi/wiki/).
+* Use the OpenMRS-OCL Subscription Module to keep your local OpenMRS synchronized to your dictionary in OCL.
