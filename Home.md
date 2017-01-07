@@ -9,6 +9,8 @@ The **Open Concept Lab** is an open-source platform for collaborative terminolog
 * [[OCL 2017 Roadmap]]
 * [[OCL Community]]
 
+Check out our [[Additional Resources]] to continue to learn about efforts to accelerate adoption of health informatics standards among low-resource countries.
+
 ## User Documentation 
 1. [[Getting Started]]
     * [[Definition of Terms]]
