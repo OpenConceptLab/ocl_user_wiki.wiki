@@ -4,7 +4,7 @@ OCL will add relevant resources as we identify them to further explore the uptak
 
 * [Open Health Information Exchange Initiative (OpenHIE)](ohie.org)
     * [Architecture Overview](https://ohie.org/architecture/)
-    * [Terminology Services Implementation Guide](https://docs.google.com/document/d/1zbn9OuK6_B6vUhYbyvklAtnvPwb9gzFXupoPfPGFDlM/edit#heading=h.gjdgxs)
+    * [Terminology Services Implementation Guide](https://docs.google.com/document/d/1zbn9OuK6_B6vUhYbyvklAtnvPwb9gzFXupoPfPGFDlM/)
 * [Tech Change Standards & Interoperability Video, 2013](http://techchange.org/media/jon-payne-on-standards-and-interoperability/)
 * [State of Standards & Interoperability for mHealth among Low and Middle Income Countries, mHealth Alliance, 2013](http://www.mhealthknowledge.org/sites/default/files/12_state_of_standards_report_2013.pdf)
 * World Health Assembly Resolutions
