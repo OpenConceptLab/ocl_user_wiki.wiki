@@ -2,7 +2,7 @@
 
 OCL will add relevant resources as we identify them to further explore the uptake of health terminology standards among low-resource settings. Here are a few:
 
-* [Open Health Information Exchange Initiative (OpenHIE)](ohie.org)
+* [Open Health Information Exchange (OpenHIE)](ohie.org)
     * [Architecture Overview](https://ohie.org/architecture/)
     * [Terminology Services Implementation Guide](https://docs.google.com/document/d/1zbn9OuK6_B6vUhYbyvklAtnvPwb9gzFXupoPfPGFDlM/)
 * [Tech Change Standards & Interoperability Video, 2013](http://techchange.org/media/jon-payne-on-standards-and-interoperability/)
