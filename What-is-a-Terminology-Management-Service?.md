@@ -1,9 +1,30 @@
-In the health and informatics space, management and adoption of evolving standards-based data dictionaries is complex and requires significant expertise.
- 
+###Overview
+Data dictionaries are important tools in improving the value and interoperability of data. A data dictionary achieves this by providing standard definitions for data that is collected, analyzed, or reported. However, organizations often struggle to maintain and adopt data dictionaries, which limits their value.
+
+A terminology management service (TMS) is software designed specifically to support organizations in the ongoing management and adoption of data dictionaries, increasing the value and interoperability of their data. A TMS does this in three ways:
+
+1. Serves as an authoritative source of data and indicator definitions
+2. Facilitates common data dictionary management activities, such as collaborative data dictionary development and publication, search, versioning, mapping to international standards, and subsetting
+3. Supports distribution, through web and mobile interfaces, downloads and exports, and an API for interfacing directly with other information systems.
+
+In health systems, the challenge of effectively and efficiently using patient data is enormous, especially given the large number of data sources, data consumers, and data standards. The following diagram depicts how a Ministry of Health might use a terminology management service to host its national health data dictionary to provide data standards to health workers and to other health information systems.
+
 ![TMS icon](http://i.imgur.com/xoJJPHy.png)
 
+In addition to hosting data dictionaries, a TMS serves as 
 
-A **Terminology Management Service** (TMS) is an open-source software solution that exists to support health administrators in the most common data dictionary management activities. It  reduces ambiguity in data collection and reporting guidelines published by health authorities, simplifies, and encourages adoption of standards by stakeholders throughout the health system.
+###OpenHIE
+
+OpenHIE is a community of practice to support implementers in 
+Dedicated to improve the health of the underserved through open and collaborative, development and support of country driven, large scale health information sharing architectures.
+
+ reduces ambiguity in data collection and reporting guidelines published by health authorities, simplifies, and encourages adoption of standards by stakeholders throughout the health system.
+
+The ongoing management and use of evolving data dictionaries is complex and requires significant expertise.
+
+
+
+
 
 A TMS is a foundational component of a national health enterprise architecture and can support a broad range of use cases for digital health information exchange, including data dictionary development, maintenance, publication, and use.
 
