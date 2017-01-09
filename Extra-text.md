@@ -1,3 +1,12 @@
+### Functions of Terminology Management Service (from OHIE Implementers Guide)
+
+* Code System Query: _Is SNOMED CT available?_
+* Concept/Code Validation: _Is Code ‘123456789’ in SNOMED CT?_
+* Code Translation: _What is the LOINC code for clinic A’s ‘CBC’ code?_
+* Value Set (Subset) Query: _Is the Maternal Health Value Set available?_
+* Value Set Resolution: _Return the contents of Maternal Health Value Set._
+
+
 #### Overview
 
 OCL is designed to increase the interoperability of data by empowering users to link their terminology to international standards, and to collaborate on creating terminology sets that are effective at accelerating convergence on best practices in health care. We are preferentially focused on low-middle income countries (LMIC), where there is a great need and great interest in participating in terminology creation and management. 
