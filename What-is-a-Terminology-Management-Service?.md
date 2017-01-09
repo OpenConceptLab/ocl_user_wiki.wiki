@@ -13,7 +13,7 @@ In health systems, the challenge of effectively and efficiently using patient da
 
 ###OpenHIE - Open Health Information Exchange
 
-The [Open Health Information Exchange Initiative (OpenHIE)](ohie.org) is a community of practice dedicated to improving the health of the underserved through open and collaborative development and support of country-driven, large-scale health information sharing architectures. The OpenHIE community has been instrumental articulating a vision for data use and interoperability within low resource health systems. Terminology services play a pivotal role in enabling the exchange of health information and are therefore a key component of the OpenHIE architecture visualized below. Countries such as Rwanda, Ethiopia and the Philippines have adopted national digital health architectures that incorporate the digital components described in the OpenHIE architecture.
+[Open Health Information Exchange (OpenHIE)](ohie.org) is a community of practice dedicated to improving the health of the underserved through open and collaborative development and support of country-driven, large-scale health information sharing architectures. The OpenHIE community has been instrumental articulating a vision for data use and interoperability within low resource health systems. Terminology services play a pivotal role in enabling the exchange of health information and are therefore a key component of the OpenHIE architecture visualized below. Countries such as Rwanda, Ethiopia and the Philippines have adopted national digital health architectures that incorporate the digital components described in the OpenHIE architecture.
 
 For more information on OpenHIE and terminology services, check out these resources:
 
