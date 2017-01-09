@@ -14,5 +14,5 @@
 * Terminology standards benefit health systems globally, but there is an acute need to lower barriers to adopting health informatics best practices in the low- and middle-income countries.
 
 ### Powerful APIs
-* Integrate Open Concept Lab directly into your infrastructure using [OCL's powerful APIs](https://github.com/OpenConceptLab/oclapi/wiki/).
+* Integrate Open Concept Lab directly into your infrastructure using [OCL's APIs](https://github.com/OpenConceptLab/oclapi/wiki/).
 * Use the OpenMRS-OCL Subscription Module to keep your local OpenMRS synchronized to your dictionary in OCL.
